@@ -1,4 +1,6 @@
-# Architectuur
+# Architectuur van de rastersimulator
+
+Dit document beschrijft de zes gesimuleerde strategieën. [Het videolab](vision/README.md) heeft een aparte uitvoering met BGR-beelden, een begrensde wachtrij, NanoDet en een optionele C++-scan.
 
 ## Doel van het experiment
 
@@ -126,12 +128,12 @@ De terminal, JSON/CSV-export en browser gebruiken dezelfde Python-kern. De brows
 
 De server biedt een catalogus met scenario's en strategieën via `/api/catalog` en berekent experimenten via `/api/run`. De browser speelt de ontvangen resultaten af; afspeelsnelheid en schermverversing veranderen de simulatietijd of detecties niet.
 
-## Grenzen
+## Grenzen van de simulator
 
-- Geen neurale inferentie, GPU/NPU-aansturing of energieverbruiksmeting.
+- De rastersimulator gebruikt helderheidssegmentatie. Alleen het afzonderlijke videolab voert neurale inferentie uit.
 - Geen livecamerakoppeling, sensorfusie of robotbesturing. De optionele [videoproef](video-tests.md) is ingericht voor de eigen gegenereerde rasterclips.
 - Geen ruis- of belichtingsmodel dat alle eigenschappen van een camera nabootst.
 - Geen garantie dat een onaangekeken cel leeg of veilig is.
 - Geen bewijs dat sparse sampling op iedere hardware sneller is dan een volledige, gevectoriseerde vergelijking.
 
-Zie [Metrics en experimenten](metrics.md) voor de betekenis van de gerapporteerde cijfers en [Vervolgstappen](roadmap.md) voor uitbreiding naar echte beelden.
+Zie [Metrics en experimenten](metrics.md) voor de betekenis van de gerapporteerde cijfers en [Vervolgstappen](roadmap.md) voor verdere validatie.

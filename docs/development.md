@@ -1,5 +1,11 @@
 # Ontwikkelen
 
+## Videolab
+
+Zie de [reproduceerbare videoproeven](vision/README.md). De module `optimus_grid/vision` bevat de lezer, kleurvergelijking, modelbeheer, C++-kern, inferentieworker, CPU-detector, stresstest en timervergelijking. De gewone simulator en de HTML-export importeren die extra pakketten pas voor een nieuwe analyse.
+
+De 3.12-taak installeert ook de optionele videopakketten en Playwright, haalt de gecontroleerde voorbeelden op en test de browser. Voor lokaal gebruik kun je na installatie van de videolaag `python -m pip install playwright` en `python -m playwright install chromium` uitvoeren. Start vervolgens `python -m tests.browser_check` of geef `--browser /pad/naar/chrome` mee. De test controleert bediening, veroudering, mobiel formaat en offline afspelen.
+
 ## Uitgangspunten
 
 - Python 3.10 of nieuwer; de kern en lokale server gebruiken de standaardbibliotheek.
@@ -61,6 +67,9 @@ De standaardserver luistert op `127.0.0.1:8765`. Een andere poort kies je met `p
 
 | GET-endpoint | Uitvoer |
 | --- | --- |
+| `/watch` | Opgenomen videoproeven bij `serve` of nieuwe verwerking bij `watch` |
+| `/api/watch-info` | Actieve modus, videonaam en gebruik van de C++-kern |
+| `/api/watch?delay=500` | Eén actieve NDJSON-stream bij `watch`, met 0 of 500 ms extra wachttijd |
 | `/api/health` | Beschikbaarheid en versie |
 | `/api/catalog` | Versie, standaardconfiguratie, scenario's en strategieën |
 | `/api/run?scenario=mixed&seed=7&frames=180` | Volledig experiment met framehistorie |

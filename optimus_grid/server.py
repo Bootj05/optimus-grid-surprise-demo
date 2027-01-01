@@ -20,6 +20,10 @@ WEB_ROOT = Path(__file__).resolve().parent.parent / "web"
 STATIC = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/index.html": ("index.html", "text/html; charset=utf-8"),
+    "/watch": ("watch.html", "text/html; charset=utf-8"),
+    "/watch.js": ("watch.js", "text/javascript; charset=utf-8"),
+    "/watch.css": ("watch.css", "text/css; charset=utf-8"),
+    "/take.json": ("take.json.gz", "application/json"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
     "/style.css": ("style.css", "text/css; charset=utf-8"),
     "/icon.svg": ("icon.svg", "image/svg+xml"),
@@ -46,7 +50,7 @@ def config_from_query(query: str, defaults: Config) -> Config:
     return config
 
 
-def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int = 8765) -> ThreadingHTTPServer:
+def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int = 8765, *, feed=None) -> ThreadingHTTPServer:
     defaults = Config() if config is None else config
     if isinstance(port, bool) or not isinstance(port, int) or not 0 <= port <= 65535:
         raise ValueError("port must be between 0 and 65535")
@@ -60,6 +64,8 @@ def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int
             self.send_response(status)
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(data)))
+            if urlsplit(self.path).path == "/take.json" and status == 200:
+                self.send_header("Content-Encoding", "gzip")
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
             self.send_header("Referrer-Policy", "no-referrer")
@@ -74,6 +80,35 @@ def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int
         def _json(self, status: int, payload: dict, head_only: bool = False) -> None:
             data = json.dumps(payload, ensure_ascii=False, allow_nan=False, separators=(",", ":")).encode("utf-8")
             self._respond(status, data, "application/json; charset=utf-8", head_only)
+
+        def _stream(self, query, head_only):
+            if head_only or feed is None:
+                self._json(405 if head_only else 404, {"error": "no live stream"}, head_only)
+                return
+            params = parse_qs(query, keep_blank_values=True, max_num_fields=1)
+            if set(params) - {"delay"} or params.get("delay", ["0"])[0] not in ("0", "500"):
+                raise ValueError("use delay=0 or delay=500")
+            delay = int(params.get("delay", ["0"])[0])
+            if not slots.acquire(blocking=False):
+                self._json(503, {"error": "De vorige proef loopt nog."})
+                return
+            packets = feed.packets(delay)
+            try:
+                self.send_response(200)
+                self.send_header("Content-Type", "application/x-ndjson")
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.end_headers()
+                self.connection.settimeout(8)
+                for packet in packets:
+                    message = json.dumps(packet, allow_nan=False, separators=(",", ":"))
+                    self.wfile.write(message.encode("utf-8") + b"\n")
+                    self.wfile.flush()
+            except OSError:
+                pass  # Reader disconnected. Cancel pending previews and inference.
+            finally:
+                packets.close()
+                slots.release()
 
         def do_GET(self) -> None:
             self._get(False)
@@ -90,6 +125,11 @@ def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int
                 if url.path in STATIC:
                     filename, mime = STATIC[url.path]
                     self._respond(200, (WEB_ROOT / filename).read_bytes(), mime, head_only)
+                elif url.path == "/api/watch-info":
+                    self._json(200, {"live": feed is not None, "native": bool(feed and feed.native),
+                                     "name": feed.path.name if feed else "vtest.avi"}, head_only)
+                elif url.path == "/api/watch":
+                    self._stream(url.query, head_only)
                 elif url.path == "/api/catalog":
                     self._json(200, {"version": __version__, "defaults": defaults.to_dict(),
                                      "scenarios": SCENARIOS, "strategies": STRATEGIES}, head_only)
@@ -118,9 +158,11 @@ def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int
     return ThreadingHTTPServer((host, port), Handler)
 
 
-def serve(config: Config, host: str = "127.0.0.1", port: int = 8765, open_browser: bool = False) -> None:
-    server = make_server(config, host, port)
+def serve(config: Config, host: str = "127.0.0.1", port: int = 8765, open_browser: bool = False, *, feed=None) -> None:
+    server = make_server(config, host, port, feed=feed)
     address = f"http://{host}:{server.server_port}/"
+    if feed is not None:
+        address += "watch"
     print(f"Optimus Grid {__version__}: {address}", flush=True)
     print("Lokale demonstrator · offline · stop met Ctrl+C", flush=True)
     if host not in ("127.0.0.1", "localhost"):

@@ -1,5 +1,7 @@
 # Metrics en experimenten
 
+Deze definities gelden voor de rastersimulator. [De metingen van het videolab](vision/README.md) hebben eigen definities voor deadlines, tegelrevisies, wachtrijen en CPU-tijd.
+
 ## Een eerlijke vergelijking
 
 Vergelijk strategieën binnen dezelfde run. Zij krijgen dan dezelfde framevolgorde, ruis en gebeurtenissen. Gebruik meerdere seeds en scenario's voor een conclusie die verder gaat dan één voorbeeld.

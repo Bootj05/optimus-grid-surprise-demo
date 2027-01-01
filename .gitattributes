@@ -1,0 +1,10 @@
+# Collapse reproducible measurements and generated previews in GitHub diffs.
+docs/benchmark-baseline.* linguist-generated=true
+docs/video-tests/report.json linguist-generated=true
+docs/video-tests/*.mp4 binary linguist-generated=true
+docs/vision/*-results.json linguist-generated=true
+docs/vision/*-repeat.json linguist-generated=true
+docs/vision/scan.json linguist-generated=true
+docs/vision/stress.json linguist-generated=true
+docs/vision/preview.gif binary linguist-generated=true
+web/take.json.gz binary linguist-generated=true

@@ -58,6 +58,8 @@ def build_parser() -> argparse.ArgumentParser:
     video.add_argument("--output", type=Path, default=Path("results/video-tests"))
     video.add_argument("--seed", type=int, default=7)
     video.add_argument("--frames", type=int, default=120)
+    from .vision.commands import register
+    register(commands)
     return parser
 
 
@@ -123,6 +125,10 @@ def main(argv: list[str] | None = None) -> int:
     arguments = list(sys.argv[1:] if argv is None else argv)
     args = parser.parse_args(arguments if arguments else ["compare"])
     try:
+        if args.command in ("watch", "vision-setup", "stress", "vision-bench"):
+            from .vision.commands import execute
+            execute(args)
+            return 0
         if args.command == "video-tests":
             from .video_tests import run_video_tests
 

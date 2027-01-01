@@ -1,14 +1,42 @@
 # Optimus Grid — Predictive Vision Lab
 
-Een lokaal experimenteerlab met als hoofdroute: **het camerabeeld houdt een visueel model actueel; herkenning leest dat model.** Een goedkope aandachtslaag vergelijkt het volledige beeld met de modelverwachting, signaleert veranderingen vroeg en kiest welke delen van het model worden bijgewerkt. Vergelijk deze werkwijze met vijf referenties op dezelfde reproduceerbare, gesimuleerde wereld.
+**Can a robot notice a 100 ms event while its detector is busy for 500 ms?** Optimus Grid compares every pixel against visual memory and dispatches immutable snapshots to a separate NanoDet worker. In a controlled replay, two pedestrians appeared in frames 3 and 4. The detector reported them at frame 22. The display kept the original timestamp and flagged both boxes as historical.
 
-De browser toont een interactieve 3D-weergave van een **2D-simulatie**. Het beeldmodel is numeriek beeldgeheugen met ouderdom per cel. De detector is synthetisch; er draait geen getraind neuraal visionmodel en er wordt geen fysieke robot bestuurd. De naam verwijst naar de oorspronkelijke inspiratie, niet naar een koppeling met Tesla Optimus.
+![Camera and attention on the left, last recognised model snapshot on the right](docs/vision/preview.gif)
 
-## Binnen een minuut starten
+**Try it in under a minute.** Run `python3 demo.py serve` and open [the video lab](http://127.0.0.1:8765/watch). Choose **100 ms in beeld** → **+500 ms** → **Naar de uitkomst**. Switch to **Normaal** and jump to the result again. The included replays need only Python 3.10+ and a browser. [Methods, full measurements and limitations](docs/vision/README.md).
+
+## Wat de proef laat zien
+
+Het raster vergelijkt ieder beeld op volledige resolutie met een bijgehouden beeldmodel. Bij een plotselinge verandering bewaart het een vaste beeldversie voor de herkenner. Terwijl die bezig is, loopt de waarneming door. De rechterkant van het videolab toont ook hoe oud de gevonden objecten zijn.
+
+Op twee korte opnamen vond de aandachtsroute alle tien handmatig gemarkeerde gebeurtenissen met **57 detectoraanroepen op 256 frames**. De referentie die elk frame analyseerde vond ze ook. Bij een herhaling op de fietsopname haalde een eenvoudige timer gemiddeld meer treffers binnen 350 ms met minder CPU-tijd. Zie [videoresultaten en timervergelijking](docs/vision/README.md). De demonstrator werkt op een CPU, stuurt geen fysieke robot aan en is onafhankelijk van Tesla.
+
+## Videolab zonder installatie
+
+Maak een zelfstandig afspeelbaar bestand met `python3 -m optimus_grid.vision.export` en open `results/Optimus-Grid.html`. Het bevat twee opgenomen proeven in twee standen. Bij **Kruispunt** zie je beweging in een echte opname. Bij **100 ms in beeld** verschijnen twee personen in een montage van twee frames. De beelden komen uit [OpenCV](https://github.com/opencv/opencv/blob/4.x/samples/data/vtest.avi).
+
+## Eigen videobestanden verwerken met NanoDet
+
+Voer deze opdrachten uit in de projectmap op Linux met Python 3.12. De derde en vierde stap halen de pakketten, gecontroleerde gewichten en voorbeeldvideo’s op.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-vision.txt
+python demo.py vision-setup --sample
+python demo.py watch --open
+```
+
+Vervang de laatste opdracht door `python demo.py watch mijn-video.mp4 --open` voor een eigen opname. Met `--native` gebruikt de scanner een lokale Linux C++17-compiler. [Stresstest, benchmarks en volledige handleiding](docs/vision/README.md).
+
+## Rastersimulator
+
+### Binnen een minuut starten
 
 Benodigd: **Python 3.10 of nieuwer** en een browser. Geen externe Python-pakketten, npm, account of API-sleutel nodig.
 
-Python is hier de controleerbare referentie-implementatie. Een C++-backend is een mogelijke vervolgstap voor een gemeten knelpunt op de doelhardware; zie [Python of C++?](docs/roadmap.md#python-of-c).
+De simulator gebruikt een synthetische helderheidsdetector in een numerieke 2D-wereld en toont die als een draaibaar raster. Hiermee vergelijk je zes strategieën onder gecontroleerde omstandigheden. De C++-uitbreiding werkt in het aparte videolab.
 
 Voer vanuit deze repository uit:
 
@@ -26,7 +54,7 @@ python3 demo.py
 
 Op Windows kun je `python3` vervangen door `py`.
 
-## In de browser
+### In de browser
 
 1. Kies een scenario en seed en klik op **Experiment uitvoeren**.
 2. Selecteer een strategie boven het beeld of in de vergelijkingstabel.
@@ -37,7 +65,7 @@ Op Windows kun je `python3` vervangen door `py`.
 
 De cijferkaarten en vergelijkingstabel beschrijven het volledige experiment. Het geselecteerde frame verandert alleen de visualisatie. Afspeelsnelheid verandert de berekende uitkomsten niet. De badge voor aandacht toont een vroeg signaal; de afzonderlijke analysebadge laat zien of daarna geen, gerichte of volledige detectoranalyse plaatsvond. De gestippelde kaders tonen geselecteerde aandachtsregio's. Bij de hoofdstrategie toont de bronvermelding welke versie van het beeldmodel de herkenning leest.
 
-## Het hoofdidee: camera → aandacht → beeldmodel → herkenning
+### Hoofdroute in de simulator
 
 De strategie **Volledig beeld + aandachtslaag** (`sentinel`) ontvangt alle beeldcellen. Zij vergelijkt het beeld met de modelverwachting, corrigeert bekende eigen beweging en schat een beperkte algemene belichtingsverschuiving. De grootste afwijking per tegel bepaalt welke delen van het beeldmodel nieuwe camerawaarden krijgen; een klein lokaal signaal wordt daardoor niet weggemiddeld in een hele tegel.
 
@@ -71,7 +99,7 @@ python3 demo.py replay --scenario mixed --seed 7 --json results/replay.json
 
 De JSON-export bevat de configuratie, metrics en gebeurtenisresultaten. Bij `replay` bevat hij ook de frames; de benchmark-CSV bevat één rij per strategie per proef. Bestaande bestanden op de gekozen uitvoerpaden worden bij een geslaagde export vervangen. Kies verschillende paden voor JSON en CSV.
 
-## Met echte videobestanden testen
+## Synthetische MP4-regressietest
 
 Met de optionele systeemprogramma's **FFmpeg en FFprobe** kun je drie eigen, stille testanimaties naar MP4 encoderen, weer decoderen en de gedecodeerde pixels door dezelfde modelketen sturen:
 
@@ -95,7 +123,7 @@ python3 demo.py video-tests --help
 
 Een goed resultaat combineert **gevonden gebeurtenissen, een korte tijd tot aandacht en detectie, en weinig werk in de uitgebreidere analyse**. Lees naast het aantal detectoraanroepen ook hoeveel beeldcellen daarin zijn geanalyseerd. De aandachtslaag blijft het volledige beeld controleren, ook wanneer de detector alleen een klein gebied bekijkt. De kosten per detectoraanroep blijven in het rekenmodel vast; kleinere regio's krijgen geen verzonnen lineaire snelheidswinst.
 
-Gemeten Python-verwerkingstijd en een veronderstelde kostprijs voor uitgebreide analyse zijn afzonderlijke grootheden. Het lab meet geen energieverbruik, echte neurale inferentietijd of veiligheid van een robot. Ook betekent “geen afwijking gevonden” alleen iets over de daadwerkelijk gecontroleerde punten.
+Gemeten Python-verwerkingstijd en een veronderstelde kostprijs voor uitgebreide analyse zijn afzonderlijke grootheden. De rastersimulator meet geen energieverbruik, neurale inferentietijd of veiligheid van een robot. Ook betekent “geen afwijking gevonden” alleen iets over de daadwerkelijk gecontroleerde punten.
 
 Lees de precieze definities in [Metrics en experimenten](docs/metrics.md).
 
@@ -111,6 +139,7 @@ Bekijk de [toelichting op deze benchmark](docs/benchmark-results.md), de [volled
 
 | Onderwerp | Document |
 | --- | --- |
+| Videolab en NanoDet op CPU | [Videoproef en prestatiemetingen](docs/vision/README.md) |
 | Datastroom, modellen en strategieën | [Architectuur](docs/architecture.md) |
 | Interpretatie, vergelijking en beperkingen van cijfers | [Metrics en experimenten](docs/metrics.md) |
 | Vastgelegde uitkomsten van de standaardbenchmark | [Benchmarkresultaten](docs/benchmark-results.md) |

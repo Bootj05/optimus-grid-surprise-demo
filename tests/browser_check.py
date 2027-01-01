@@ -1,0 +1,77 @@
+"""Real Chromium check. Run from repository root with python -m tests.browser_check."""
+
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+import tempfile
+from threading import Thread
+
+from playwright.sync_api import expect, sync_playwright
+
+from optimus_grid.server import make_server
+from optimus_grid.vision.export import export
+
+
+def check(page, address):
+    page.goto(address)
+    expect(page.locator("#then")).to_contain_text("F")
+    expect(page.locator("#error")).to_be_hidden()
+    page.locator("#scene").select_option("pulse")
+    expect(page.locator("#range")).to_contain_text("Frame 3 /")
+    page.locator("#proof").click()
+    expect(page.locator("#then")).to_contain_text("F3 ")
+    expect(page.locator("#meaning")).to_contain_text("verouderd")
+    delayed = page.locator("#range").inner_text()
+    page.locator('[data-delay="0"]').click()
+    page.locator("#proof").click()
+    expect(page.locator("#range")).not_to_have_text(delayed)
+    page.locator('[data-view="age"]').click()
+    page.locator("#next").click()
+    expect(page.locator("#meaning")).to_contain_text("oudste tegel")
+    page.set_viewport_size({"width": 390, "height": 844})
+    assert page.evaluate("document.body.scrollWidth") <= 390
+    page.locator("#overlay").click()
+    expect(page.locator("#overlay")).to_have_attribute("aria-pressed", "false")
+    page.locator("#play").click()
+    expect(page.locator("#notice")).to_contain_text("wachtrij", timeout=10000)
+    page.set_viewport_size({"width": 1440, "height": 1000})
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--browser", help="Path to a local Chrome/Chromium executable")
+    parser.add_argument("--screenshot", type=Path)
+    args = parser.parse_args()
+    server = make_server(port=0)
+    server.RequestHandlerClass.log_message = lambda *a: None
+    Thread(target=server.serve_forever, daemon=True).start()
+    errors = []
+    try:
+        with sync_playwright() as pw, tempfile.TemporaryDirectory() as tmp:
+            browser = pw.chromium.launch(executable_path=args.browser)
+            page = browser.new_page(viewport={"width": 1440, "height": 1000})
+            page.on("pageerror", lambda exc: errors.append(str(exc)))
+            base = f"http://127.0.0.1:{server.server_port}"
+            page.goto(base)
+            expect(page.locator("#play-button")).to_be_enabled(timeout=20000)
+            check(page, base + "/watch")
+            target = Path(tmp) / "preview.html"
+            export(target)
+            page.context.set_offline(True)
+            check(page, target.as_uri())
+            if args.screenshot:
+                page.reload()
+                expect(page.locator("#then")).to_contain_text("F")
+                page.screenshot(path=str(args.screenshot), full_page=True)
+            browser.close()
+        if errors:
+            raise AssertionError(errors)
+    finally:
+        server.shutdown()
+        server.server_close()
+    print("PASS simulator, video, offline HTML, delayed event, playback and mobile controls")
+
+
+if __name__ == "__main__":
+    main()

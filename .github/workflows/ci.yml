@@ -27,6 +27,8 @@ jobs:
           sudo apt-get install -y --no-install-recommends ffmpeg
           ffmpeg -version
           ffprobe -version
+          python -m pip install -r requirements-vision.txt playwright
+          python demo.py vision-setup --sample
       - name: Run regression and integration tests
         run: python -m unittest discover -s tests -v
       - name: Check CLI entry point
@@ -35,4 +37,8 @@ jobs:
         if: matrix.python == '3.12'
         run: |
           node --check web/app.js
+          node --check web/watch.js
           node tests/web_smoke.cjs
+      - name: Test Chromium playback and the offline export
+        if: matrix.python == '3.12'
+        run: python -m tests.browser_check --browser /usr/bin/google-chrome

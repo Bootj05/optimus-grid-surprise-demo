@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0 — Aandacht vóór herkenning
+
+- Volledige BGR-invoer uit lokale video, bronklok, regionale revisies en onveranderlijke beeldversies voor NanoDet.
+- Onafhankelijke inferentieworker met een begrensde rij voor plotselinge veranderingen, vervanging van gewoon werk en registratie van fouten en verlies.
+- Videolab met twee opgenomen proeven, een live verwerking van bestanden, een offline HTML-export en een Chromium-test.
+- Linux C++17-vergelijking naast OpenCV, plus vijf gepaarde rondes met controle op identieke uitkomsten.
+- Twee opgenomen video’s, handmatige vensters, timerfasen, een montage van 100 ms en een stresstest met 500 ms extra wachttijd. Zie [Videolab](docs/vision/README.md).
+
+
 ## 0.2.0 — Predictive Vision Lab
 
 Deze uitbreiding bouwt voort op de oorspronkelijke repositorysnapshot `9db5e3a9b1685c23d62cfe4db3dfecb033c7ae1d`.
