@@ -1,0 +1,31 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run regression and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Check CLI entry point
+        run: python demo.py --help
+      - name: Check UI syntax and DOM/API contract
+        if: matrix.python == '3.12'
+        run: |
+          node --check web/app.js
+          node tests/web_smoke.cjs
