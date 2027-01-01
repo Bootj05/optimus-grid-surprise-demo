@@ -53,7 +53,7 @@ python3 demo.py replay --scenario mixed --seed 7 --json results/replay.json
 | [`web/`](../web/) | Offline interface en Canvas-weergave |
 | [`tests/`](../tests/) | Regressie- en integratietests |
 
-De GitHub Actions-workflow is ingesteld voor Python 3.10, 3.12 en 3.13. De aanvullende DOM/API-interfacecontrole draait in de Python 3.12-taak. Een geconfigureerde workflow is nog geen bewijs van een geslaagde run; bekijk de checks bij de betreffende commit.
+De GitHub Actions-workflow is ingesteld voor Python 3.10, 3.12 en 3.13. De Python 3.12-taak installeert FFmpeg en voert daardoor ook de echte MP4-encode/decode-tests uit; de aanvullende DOM/API-interfacecontrole draait in dezelfde taak. De andere versies mogen de optionele codec-tests overslaan wanneer de hulpmiddelen ontbreken. Een geconfigureerde workflow is nog geen bewijs van een geslaagde run; bekijk de checks bij de betreffende commit.
 
 ## Lokale API en uitvoerformaat
 
