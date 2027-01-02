@@ -1,5 +1,7 @@
 # Metrics en experimenten
 
+Zie [Scenariolab](forecast/README.md) voor de vergelijking op gelijke detectorframes, werkelijk CPU-verbruik en de proef met twee ballen. De [hardwaremeting](../hardware/README.md) telt gesimuleerde klokflanken vanaf het eerste pixelpaar.
+
 Deze definities gelden voor de rastersimulator. In het [bewegingslab](motion/README.md) staan de definities van afdekking, voorspellingsfout, spoorbehoud en vroege signalen. [De metingen van het videolab](vision/README.md) hebben eigen definities voor deadlines, tegelrevisies, wachtrijen en CPU-tijd.
 
 ## Een eerlijke vergelijking

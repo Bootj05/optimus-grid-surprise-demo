@@ -1,14 +1,30 @@
 # Optimus Grid — Predictive Vision Lab
 
+**Can a robot keep track of the same object when its most likely prediction fails?** Version 0.5 follows three possible paths for each object. They share twelve extra tile checks across the entire scene. The grid still compares every pixel. A separate [SystemVerilog front end](hardware/README.md) can raise an interrupt before the scan completes.
+
+![Three hypotheses competing for attention as the ball reverses behind a crate](docs/forecast/preview.gif)
+
+**Run the replay** with `python3 demo.py serve` and open [the scenario lab](http://127.0.0.1:8765/forecast). At frame 59 the grid sees an unexpected change. At frame 61 reversal becomes the leading hypothesis. At frame 66 the detector confirms the ball. Across five simulated reversals the tracker retained the original ID five times with 0.5 and zero times with 0.4, using identical detector inputs. The result also held with a second ball in view.
+
+## Nieuw in 0.5
+
+Bij **Twee ballen** kun je de weging van mogelijke gevolgen uitzetten. Bij **Hardwareproef** zie je op welke kloktik de eerste melding komt. De [meetopzet en resultaten](docs/forecast/README.md) beschrijven de zes scènes, twee echte opnamen, de onzekerheidsberekening en de beperkingen.
+
+- **Zelfde herkenningsmomenten.** Beide versies vonden alle tien gemarkeerde gebeurtenissen in de video's bij 83 NanoDet-aanroepen. De extra rekenlaag kostte in de primaire proef 3,2% meer CPU-tijd.
+- **Zelf plannen.** Met 69 aanroepen bleef 0.5 binnen de CPU-tijd van 0.4 en miste de geparkeerde fiets. In een aanvullende vergelijking haalde de stand met 10% reserve alle tien treffers met 73 aanroepen. Het resultaat hangt af van de gekozen frames.
+- **Hardware.** De [RTL-simulatie](hardware/README.md) controleerde 300 vergelijkingen met en zonder voorselectie. De eerste melding kwam 100 keer eerder en er waren vier extra meldingen. Synthese en simulatie zijn uitgevoerd. Prestaties op een echt bord zijn nog onbekend.
+
+De opgenomen demonstratie werkt zonder extra pakketten. Maak met `python3 -m optimus_grid.vision.export --forecast` één zelfstandig afspeelbare `results/Optimus-Grid-0.5.html`. Voor een eigen video gebruik je na de installatie hieronder `python3 demo.py watch mijn-video.mp4 --predict --tiles 12 --hz 5 --open`.
+
+## De bewegingsproef van 0.4
+
 **Can a robot notice that its prediction is wrong before it recognises the object again?** A ball rolls behind a crate. The camera keeps turning. In one run the ball continues. In the other it hits a hidden stop and rolls back. At frame 59 the grid flags activity on the wrong side of the crate. At frame 66 the detector sees enough of the ball to recognise it again.
 
-![The low camera predicts the ball's path. An independent overhead view reveals the bounce.](docs/motion/preview.gif)
+[Watch the original motion experiment](docs/motion/preview.gif).
 
 **Run the replay with Python 3.10+ and a browser.** Start `python3 demo.py serve`, open [the motion lab](http://127.0.0.1:8765/motion) and choose **Terugkaatsing**. Step through **Afwijking** and **Terug in beeld**. Try **Rechtdoor** as the control. No weights or external packages are needed for playback.
 
 Across five variations of this simulated scene, all five reversals triggered the warning. One of the five straight passes triggered it too. The seven-frame gap is 350 ms of simulated time at 20 fps. It measures the interval between a spatial cue and a new detection. The controlled experiment uses a colour and shape detector. Real videos use NanoDet. [Method, counterexamples and data](docs/motion/README.md).
-
-## Nieuw in 0.4
 
 De [bewegingsproef](docs/motion/README.md) laat de camera draaien, het licht verspringen en de bal achter een kist verdwijnen. Alleen de beoordelaar kent de werkelijke positie. Klik op **Zichtbaar** om de controlecamera en de uitkomsten te verbergen. Vergelijk bij **Lege hal** de standen **Ruw** en **Gecorrigeerd**.
 
@@ -157,6 +173,8 @@ Bekijk de [toelichting op deze benchmark](docs/benchmark-results.md), de [volled
 
 | Onderwerp | Document |
 | --- | --- |
+| Scenario’s, verdeelregel en gelijk rekenbudget | [Scenariolab](docs/forecast/README.md) |
+| Hardwarekern, interrupt en simulatie | [SystemVerilog](hardware/README.md) |
 | Bewegingscorrectie, objectsporen en 3D-proeven | [Bewegingslab](docs/motion/README.md) |
 | Videolab en NanoDet op CPU | [Videoproef en prestatiemetingen](docs/vision/README.md) |
 | Datastroom, modellen en strategieën | [Architectuur](docs/architecture.md) |

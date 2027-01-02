@@ -47,10 +47,15 @@ class Update:
 class VideoGrid:
     """One writer. Refresh and recognition run on separate clocks in media time."""
 
-    def __init__(self, tile=24, threshold=38, refresh_ms=1200, interval_ms=300, native=False, motion=False):
+    def __init__(self, tile=24, threshold=38, refresh_ms=1200, interval_ms=300, native=False, motion=False,
+                 packed=False, frontend=None):
         if not 4 <= tile <= 256 or not 1 <= threshold <= 255 or refresh_ms <= 0 or interval_ms < 0:
             raise ValueError("invalid video grid settings")
         self.motion = motion
+        self.packed = packed
+        if frontend is not None and native:
+            raise ValueError("use a single tile scanner")
+        self.frontend = frontend
         self.native = native
         if native:
             from .native import kernel
@@ -95,8 +100,10 @@ class VideoGrid:
     def _compare(self, frame):
         expected, valid, motion = self.image, None, None
         if self.motion:
-            expected, valid, motion = predict(self.image, frame)
-        if self.native:
+            expected, valid, motion = predict(self.image, frame, self.packed)
+        if self.frontend is not None:
+            active, urgent, modified = self.frontend.scan(frame, expected, self.tile, self.threshold)
+        elif self.native:
             from .native import scan
             active, urgent, modified = scan(frame, expected, self.tile, self.threshold)
         else:
@@ -106,8 +113,12 @@ class VideoGrid:
         if valid is not None:
             revealed = self._counts((~valid).astype(np.uint8) * 255) > 0
             h, w = valid.shape
-            old = previous.repeat(self.tile, 0).repeat(self.tile, 1)
-            aligned = cv2.warpPerspective(old[:h, :w].astype(np.uint8), motion.matrix,
+            if self.packed:
+                old = cv2.resize(previous.astype(np.uint8), None, fx=self.tile, fy=self.tile,
+                                 interpolation=cv2.INTER_NEAREST)[:h, :w]
+            else:
+                old = previous.repeat(self.tile, 0).repeat(self.tile, 1)[:h, :w].astype(np.uint8)
+            aligned = cv2.warpPerspective(old, motion.matrix,
                                           (w, h), flags=cv2.INTER_NEAREST)
             previous = self._counts(aligned * 255) > 0
         near = cv2.dilate(previous.astype(np.uint8), None).astype(bool)
@@ -131,7 +142,7 @@ class VideoGrid:
 
     def step(self, frame: np.ndarray, pts_ms: float,
              on_signal: Callable[[Signal], None] | None = None, *,
-             forecast: Callable | None = None) -> Update:
+             forecast: Callable | None = None, defer=False) -> Update:
         if frame.ndim != 3 or frame.shape[2] != 3 or frame.dtype != np.uint8 or not frame.size:
             raise ValueError("expected an 8-bit BGR image")
         if not np.isfinite(pts_ms) or pts_ms < 0 or pts_ms <= self.pts_ms:
@@ -179,6 +190,13 @@ class VideoGrid:
             reason = "change"
         elif elapsed >= 1000:
             reason = "periodic"
+        if defer:
+            return Update(signal, selection, reason, None, motion)
+        return self.issue(signal, selection, reason, motion)
+
+    def issue(self, signal, selection, reason, motion):
+        """Freeze only authorised work. A denied request leaves the dirty bit set."""
+        pts_ms = self.pts_ms
         # An extra surprise snapshot must not postpone the next scheduled check.
         if reason and reason != "surprise":
             self.last_request = pts_ms

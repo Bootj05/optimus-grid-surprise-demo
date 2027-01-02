@@ -56,6 +56,14 @@
     }
     if (layer === "tracks") {
       const px = w/525;
+      for (const branch of row.forecast || []) {
+        const color = {go:"#71ead1",stop:"#ffbd70",return:"#c0a3ff"}[branch.mode];
+        branch.tiles.forEach(i => block(i,color+"38",color+"bb"));
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.arc(...branch.future,(1.6+3*branch.weight)*px,0,Math.PI*2);
+        ctx.fill();
+      }
       for (const t of row.tracks) {
         const [cx,cy] = t.center, [bw,bh] = t.size;
         if (cx<0 || cy<0 || cx>=w || cy>=h) continue;
@@ -136,7 +144,9 @@
       const m = row.motion;
       const shift = !m ? "Start" : m.status==="uncertain" ? "Geen betrouwbare correctie" :
         "Beeldverschuiving "+number(m.dx,1)+" × "+number(m.dy,1)+" px";
-      set("meaning",row.tracks.length+" sporen · "+shift+" · blauw is nieuw beeld");
+      const detail = row.forecast?.length ? row.forecast.length+" scenario’s · "+
+        row.forecast.reduce((sum,p)=>sum+p.tiles.length,0)+" tegels" : shift+" · blauw is nieuw beeld";
+      set("meaning",row.tracks.length+" sporen · "+detail);
     } else if (mode === "age") {
       set("meaning","Paars = ouder · oudste tegel "+ms(age.reduce((a,b)=>Math.max(a,b),0)));
     } else {
@@ -259,7 +269,7 @@
     const offline = !!window.gridRecording;
     const info = offline ? {name:"vtest.avi",live:false} : await (await fetch("/api/watch-info")).json();
     live = info.live;
-    if (offline) $("sim").hidden = $("rig").hidden = true;
+    if (offline) $("branches").hidden = $("sim").hidden = $("rig").hidden = true;
     if (info.motion) {
       $("track-view").hidden = false;
       mode = "tracks";

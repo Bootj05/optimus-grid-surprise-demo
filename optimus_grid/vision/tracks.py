@@ -106,11 +106,11 @@ class TrackMemory:
                 if items[j].label != track.label or min(width, height) <= 0:
                     continue
                 scale = sqrt((width*height)/(w*h))
-                distance = hypot(cx-x-vx*dt, cy-y-vy*dt)
-                gate = max(w, h) * (1.5 if track.hits < 2 else 1.) + radius
-                if distance <= gate and .52 <= scale <= 1.95:
-                    cost = distance/gate + .35*abs(log(scale)-track.growth*dt)
-                    candidates.append((cost, track.id, j, origin, distance, scale))
+                if .52 <= scale <= 1.95:
+                    match = self._match(track, origin, dt, cx, cy, scale)
+                    if match is not None:
+                        cost, estimate, distance = match
+                        candidates.append((cost, track.id, j, estimate, distance, scale))
         used, assigned = set(), set()
         for _, key, j, origin, distance, scale in sorted(candidates):
             if key in used or j in assigned:
@@ -142,6 +142,15 @@ class TrackMemory:
             self.created += 1
             self.tracks[self.created] = Track(self.created, detection.label, i, ms, *boxes[j])
         return True
+
+    def _match(self, track, origin, dt, cx, cy, scale):
+        x, y, w, h, vx, vy, radius = origin
+        distance = hypot(cx-x-vx*dt, cy-y-vy*dt)
+        gate = max(w, h) * (1.5 if track.hits < 2 else 1.) + radius
+        if distance <= gate:
+            cost = distance/gate + .35*abs(log(scale)-track.growth*dt)
+            return cost, origin, distance
+        return None
 
     def view(self):
         rows = []

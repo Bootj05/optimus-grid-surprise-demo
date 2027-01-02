@@ -20,6 +20,11 @@ WEB_ROOT = Path(__file__).resolve().parent.parent / "web"
 STATIC = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/index.html": ("index.html", "text/html; charset=utf-8"),
+    "/forecast": ("forecast.html", "text/html; charset=utf-8"),
+    "/forecast.js": ("forecast.js", "text/javascript; charset=utf-8"),
+    "/forecast.css": ("forecast.css", "text/css; charset=utf-8"),
+    "/interrupts.json": ("interrupts.json", "application/json"),
+    "/forecast.json": ("forecast.json.gz", "application/json"),
     "/motion": ("motion.html", "text/html; charset=utf-8"),
     "/motion.js": ("motion.js", "text/javascript; charset=utf-8"),
     "/motion.css": ("motion.css", "text/css; charset=utf-8"),
@@ -68,7 +73,7 @@ def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int
             self.send_response(status)
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(data)))
-            if urlsplit(self.path).path in ("/take.json", "/rig.json") and status == 200:
+            if urlsplit(self.path).path in ("/take.json", "/rig.json", "/forecast.json") and status == 200:
                 self.send_header("Content-Encoding", "gzip")
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")

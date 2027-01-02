@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0 — Gedeelde aandacht en een eigen hardwarekern
+
+- Drie bewegingen per spoor met concurrerende tegelcontroles op basis van onzekerheid, lokaal bewijs en mogelijke gevolgen. Brongebonden koppeling van vertraagde metingen.
+- Nieuwe opties `--predict`, `--tiles` en `--hz` voor watch en stress. De bestaande routes en hun instellingen blijven bruikbaar.
+- [Scenariolab](docs/forecast/README.md) met zes proeven, een zelfstandig afspeelbare export en een tijdlijn van werkelijke aanvragen.
+- `forecast-bench` vergelijkt 0.4, dezelfde modelkopieën en adaptieve planning. Een aparte serie meet zes niveaus van reservering.
+- [Hardwarekern](hardware/README.md) met eenmalige prioriteitskaart, normale en vervroegde interrupt, Verilator-co-simulatie en generieke synthese.
+
 ## 0.4.0 — Voorspellen bij bewegende camera
 
 - Schatting van camerabeweging en belichting uit de pixels. Nieuw zichtbare randen krijgen een eigen masker.

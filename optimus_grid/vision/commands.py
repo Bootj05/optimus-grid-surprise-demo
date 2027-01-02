@@ -16,6 +16,13 @@ def register(commands):
     rig.add_argument("--no-feedback", action="store_true", help="Schakel extra controles vanuit sporen uit.")
     rig.add_argument("--record", type=Path, help="Bewaar de eerste seed als herhaling (.json.gz).")
     rig.add_argument("--json", type=Path, default=Path("results/motion.json"))
+    bench = commands.add_parser("forecast-bench", help="Vergelijk 0.4 en 0.5 onder hetzelfde herkenningsbudget.")
+    bench.add_argument("--seeds", type=int, nargs="+", default=[7])
+    bench.add_argument("--tiles", type=int, default=12)
+    bench.add_argument("--videos", action="store_true", help="Neem ook beide NanoDet-opnamen mee.")
+    bench.add_argument("--repeats", type=int, default=3, help="Aantal metingen per echte video.")
+    bench.add_argument("--record", type=Path, help="Bewaar de eerste seed als herhaling (.json.gz).")
+    bench.add_argument("--json", type=Path, default=Path("results/forecast.json"))
     for name, description in (
         ("watch", "Bekijk aandacht en herkenning tijdens het afspelen van een video."),
         ("stress", "Meet de onafhankelijke aandachtslaag bij trage herkenning."),
@@ -28,6 +35,9 @@ def register(commands):
         parser.add_argument("--motion", action="store_true",
                             help="Schat camerabeweging en lichtwissels. Volg objecten bij watch en stress.")
         if name != "vision-bench":
+            parser.add_argument("--predict", action="store_true", help="Gebruik drie voorspellingen per spoor.")
+            parser.add_argument("--tiles", type=int, default=12, help="Gedeeld aantal extra modeltegels per frame.")
+            parser.add_argument("--hz", type=float, default=5., help="Aanvragen per seconde met --predict, buffer van 2.")
             parser.add_argument("--feedback", action="store_true", help="Activeer --motion en spoorgebonden hercontroles.")
         if name == "watch":
             parser.add_argument("--port", type=int, default=8765)
@@ -54,23 +64,34 @@ def execute(args):
                            f" ({exc})") from exc
     from ..cli import write_json
     from ..core import Config
-    if args.command == "motion-lab":
-        from ..rig.trial import suite
+    if args.command in ("motion-lab", "forecast-bench"):
         if args.record and (args.record.resolve() == args.json.resolve()
                             or not args.record.name.endswith(".json.gz")):
             raise ValueError("Kies een apart .json.gz-bestand voor de herhaling.")
-        write_json(args.json, suite(args.seeds, args.native, args.record, not args.no_feedback))
+        if args.command == "forecast-bench":
+            from ..rig.budget import suite
+            from .assets import BIKES
+            if args.json.resolve() in {p.resolve() for p in (SAMPLE, BIKES, WEIGHTS)}:
+                raise ValueError("Kies een apart uitvoerpad.")
+            write_json(args.json, suite(args.seeds, args.tiles, args.repeats, args.record, args.videos))
+        else:
+            from ..rig.trial import suite
+            write_json(args.json, suite(args.seeds, args.native, args.record, not args.no_feedback))
         return
     if not WEIGHTS.is_file() or not args.video.is_file():
         raise ValueError("Controleer het videopad en draai python3 demo.py vision-setup --sample.")
     if not 1 <= args.frames <= 100_000:
         raise ValueError("Kies 1 t/m 100000 frames.")
     cv2.setNumThreads(1)
+    if getattr(args, "predict", False):
+        from .forecast import ScenarioMemory
+        ScenarioMemory(args.tiles, args.hz)  # Validate before a web session starts.
     if args.command == "watch":
         from ..server import serve
         from .feed import Feed
         serve(Config(), port=args.port, open_browser=args.open,
-              feed=Feed(args.video, args.frames, NanoDet(), args.native, args.motion, args.feedback))
+              feed=Feed(args.video, args.frames, NanoDet(), args.native, args.motion, args.feedback,
+                        predict=args.predict, tiles=args.tiles, hz=args.hz))
         return
     if args.json.resolve() in {args.video.resolve(), WEIGHTS.resolve()} or (
             getattr(args, "labels", None) and args.json.resolve() == args.labels.resolve()):
@@ -78,7 +99,7 @@ def execute(args):
     if args.command == "stress":
         from .assets import DIGEST, checksum
         result = next(stream(args.video, args.frames, NanoDet(), args.delay_ms, native=args.native, motion=args.motion,
-                             feedback=args.feedback))
+                             feedback=args.feedback, predict=args.predict, tiles=args.tiles, hz=args.hz))
         result.update(sha256=checksum(args.video), video=args.video.name, model_sha256=DIGEST)
         print(f"{result['frames']} frames, {result['stats']['completed']} analyses, "
               f"P99 aandacht {result['attention_p99_ms']} ms, "

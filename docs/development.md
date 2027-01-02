@@ -1,5 +1,9 @@
 # Ontwikkelen
 
+## Voorspeller en hardware
+
+Draai `python3 -m unittest tests.test_forecast tests.test_rtl -v` voor de [0.5-proeven](forecast/README.md). De Python 3.12-taak installeert Verilator en Yosys, controleert de [RTL-kern](../hardware/README.md) en draait de willekeurige pixeltest. Voor de drie volledige hardwarescènes gebruik je `python3 -m hardware.check` en vervang je na controle `web/interrupts.json` door `results/rtl.json`. Voor een nieuwe preview draait `python3 -m tests.capture_motion --forecast` de zelfstandige HTML met Chromium en FFmpeg.
+
 ## Bewegingslab
 
 De [meetopzet](motion/README.md) beschrijft de afgescheiden 3D-generator, beoordelaar en videovergelijking. De generator deelt alleen beeldpixels en presentatietijd met `Observer.step`. Een waarnemer houdt zijn eigen toestand bij. Houd de twee camerastandpunten en de testlabels gescheiden.

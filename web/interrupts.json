@@ -1,0 +1,6046 @@
+{
+  "schema": 1,
+  "size": [
+    576,
+    324
+  ],
+  "tile": 24,
+  "threshold": 38,
+  "seed": 7,
+  "parity": true,
+  "runs": [
+    {
+      "scene": "bounce",
+      "frames": 101,
+      "comparisons": 100,
+      "calls": 25,
+      "earlier": 65,
+      "extra": 1,
+      "max_saved": 9202,
+      "events": [
+        {
+          "frame": 1,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 2,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 3,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 4,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 5,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 6,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 7,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 8,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 9,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 10,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 11,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 12,
+          "armed": 0,
+          "normal": {
+            "clock": 92740,
+            "tile": 144,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92740,
+            "tile": 144,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 13,
+          "armed": 0,
+          "normal": {
+            "clock": 93331,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 93331,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 14,
+          "armed": 0,
+          "normal": {
+            "clock": 92739,
+            "tile": 144,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92739,
+            "tile": 144,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 15,
+          "armed": 0,
+          "normal": {
+            "clock": 93350,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 93350,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 16,
+          "armed": 0,
+          "normal": {
+            "clock": 92200,
+            "tile": 145,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92200,
+            "tile": 145,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 17,
+          "armed": 0,
+          "normal": {
+            "clock": 91046,
+            "tile": 145,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91046,
+            "tile": 145,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 18,
+          "armed": 0,
+          "normal": {
+            "clock": 91045,
+            "tile": 145,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91045,
+            "tile": 145,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 19,
+          "armed": 0,
+          "normal": {
+            "clock": 92197,
+            "tile": 145,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92197,
+            "tile": 145,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 20,
+          "armed": 12,
+          "normal": {
+            "clock": 92776,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91631,
+            "tile": 145,
+            "watched": true,
+            "pulses": 11,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 21,
+          "armed": 12,
+          "normal": {
+            "clock": 92210,
+            "tile": 146,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91078,
+            "tile": 146,
+            "watched": true,
+            "pulses": 12,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 22,
+          "armed": 12,
+          "normal": {
+            "clock": 91665,
+            "tile": 147,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91086,
+            "tile": 147,
+            "watched": true,
+            "pulses": 13,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 23,
+          "armed": 12,
+          "normal": {
+            "clock": 92233,
+            "tile": 147,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91656,
+            "tile": 146,
+            "watched": true,
+            "pulses": 11,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 24,
+          "armed": 12,
+          "normal": {
+            "clock": 91660,
+            "tile": 147,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91102,
+            "tile": 147,
+            "watched": true,
+            "pulses": 9,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 25,
+          "armed": 12,
+          "normal": {
+            "clock": 91688,
+            "tile": 148,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90531,
+            "tile": 148,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 26,
+          "armed": 12,
+          "normal": {
+            "clock": 92822,
+            "tile": 147,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90539,
+            "tile": 148,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 27,
+          "armed": 12,
+          "normal": {
+            "clock": 100885,
+            "tile": 171,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91683,
+            "tile": 148,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 28,
+          "armed": 12,
+          "normal": {
+            "clock": 92266,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91691,
+            "tile": 148,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 29,
+          "armed": 12,
+          "normal": {
+            "clock": 92274,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91699,
+            "tile": 148,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 30,
+          "armed": 12,
+          "normal": {
+            "clock": 93431,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92855,
+            "tile": 148,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 31,
+          "armed": 12,
+          "normal": {
+            "clock": 99766,
+            "tile": 172,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 95205,
+            "tile": 150,
+            "watched": true,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 32,
+          "armed": 12,
+          "normal": {
+            "clock": 92904,
+            "tile": 150,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92327,
+            "tile": 150,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 33,
+          "armed": 12,
+          "normal": {
+            "clock": 91181,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90602,
+            "tile": 151,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 34,
+          "armed": 12,
+          "normal": {
+            "clock": 90612,
+            "tile": 151,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90031,
+            "tile": 151,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 35,
+          "armed": 12,
+          "normal": {
+            "clock": 90621,
+            "tile": 151,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90041,
+            "tile": 151,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 36,
+          "armed": 12,
+          "normal": {
+            "clock": 90630,
+            "tile": 152,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90050,
+            "tile": 152,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 37,
+          "armed": 12,
+          "normal": {
+            "clock": 90637,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90059,
+            "tile": 152,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 38,
+          "armed": 12,
+          "normal": {
+            "clock": 91204,
+            "tile": 152,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90068,
+            "tile": 152,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 39,
+          "armed": 12,
+          "normal": {
+            "clock": 91213,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90639,
+            "tile": 152,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 40,
+          "armed": 12,
+          "normal": {
+            "clock": 91221,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90647,
+            "tile": 152,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 41,
+          "armed": 12,
+          "normal": {
+            "clock": 91805,
+            "tile": 153,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91229,
+            "tile": 153,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 42,
+          "armed": 12,
+          "normal": {
+            "clock": 93536,
+            "tile": 153,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92960,
+            "tile": 153,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 43,
+          "armed": 12,
+          "normal": {
+            "clock": 98147,
+            "tile": 177,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 97571,
+            "tile": 177,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 44,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 45,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 46,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 47,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 48,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 49,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 50,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 51,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 52,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 53,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 54,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 55,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 56,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 57,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 58,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 59,
+          "armed": 12,
+          "normal": {
+            "clock": 98761,
+            "tile": 179,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 98185,
+            "tile": 179,
+            "watched": true,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 60,
+          "armed": 12,
+          "normal": {
+            "clock": 92431,
+            "tile": 155,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91854,
+            "tile": 155,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 61,
+          "armed": 12,
+          "normal": {
+            "clock": 91276,
+            "tile": 155,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90702,
+            "tile": 155,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 62,
+          "armed": 12,
+          "normal": {
+            "clock": 90699,
+            "tile": 155,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89553,
+            "tile": 155,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 63,
+          "armed": 12,
+          "normal": {
+            "clock": 91268,
+            "tile": 154,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90120,
+            "tile": 154,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 64,
+          "armed": 12,
+          "normal": {
+            "clock": 90690,
+            "tile": 154,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90116,
+            "tile": 154,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 65,
+          "armed": 12,
+          "normal": {
+            "clock": 91260,
+            "tile": 154,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90111,
+            "tile": 154,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 66,
+          "armed": 12,
+          "normal": {
+            "clock": 90681,
+            "tile": 154,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90106,
+            "tile": 154,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 67,
+          "armed": 12,
+          "normal": {
+            "clock": 89532,
+            "tile": 154,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89529,
+            "tile": 154,
+            "watched": true,
+            "pulses": 10,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 68,
+          "armed": 12,
+          "normal": {
+            "clock": 89533,
+            "tile": 154,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89526,
+            "tile": 154,
+            "watched": true,
+            "pulses": 10,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 69,
+          "armed": 12,
+          "normal": {
+            "clock": 91239,
+            "tile": 153,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90091,
+            "tile": 153,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 70,
+          "armed": 12,
+          "normal": {
+            "clock": 91233,
+            "tile": 153,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90085,
+            "tile": 153,
+            "watched": true,
+            "pulses": 9,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 71,
+          "armed": 12,
+          "normal": {
+            "clock": 92407,
+            "tile": 154,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90080,
+            "tile": 153,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 72,
+          "armed": 12,
+          "normal": {
+            "clock": 91223,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90647,
+            "tile": 152,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 73,
+          "armed": 12,
+          "normal": {
+            "clock": 91217,
+            "tile": 152,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90641,
+            "tile": 152,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 74,
+          "armed": 12,
+          "normal": {
+            "clock": 91210,
+            "tile": 152,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90061,
+            "tile": 152,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 75,
+          "armed": 12,
+          "normal": {
+            "clock": 91203,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90055,
+            "tile": 152,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 76,
+          "armed": 12,
+          "normal": {
+            "clock": 91198,
+            "tile": 151,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90049,
+            "tile": 152,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 77,
+          "armed": 12,
+          "normal": {
+            "clock": 92339,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89469,
+            "tile": 151,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 78,
+          "armed": 12,
+          "normal": {
+            "clock": 91183,
+            "tile": 151,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90035,
+            "tile": 151,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 79,
+          "armed": 12,
+          "normal": {
+            "clock": 90039,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89455,
+            "tile": 151,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 80,
+          "armed": 12,
+          "normal": {
+            "clock": 91179,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90021,
+            "tile": 150,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 81,
+          "armed": 12,
+          "normal": {
+            "clock": 90588,
+            "tile": 150,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90013,
+            "tile": 150,
+            "watched": true,
+            "pulses": 9,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 82,
+          "armed": 12,
+          "normal": {
+            "clock": 91155,
+            "tile": 150,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90006,
+            "tile": 150,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 83,
+          "armed": 12,
+          "normal": {
+            "clock": 90573,
+            "tile": 149,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89998,
+            "tile": 149,
+            "watched": true,
+            "pulses": 9,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 84,
+          "armed": 12,
+          "normal": {
+            "clock": 91138,
+            "tile": 149,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89991,
+            "tile": 149,
+            "watched": true,
+            "pulses": 11,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 85,
+          "armed": 12,
+          "normal": {
+            "clock": 91130,
+            "tile": 149,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89983,
+            "tile": 149,
+            "watched": true,
+            "pulses": 11,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 86,
+          "armed": 12,
+          "normal": {
+            "clock": 98024,
+            "tile": 172,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89975,
+            "tile": 148,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 87,
+          "armed": 12,
+          "normal": {
+            "clock": 91689,
+            "tile": 148,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91114,
+            "tile": 148,
+            "watched": true,
+            "pulses": 9,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 88,
+          "armed": 12,
+          "normal": {
+            "clock": 98009,
+            "tile": 171,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90532,
+            "tile": 148,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 89,
+          "armed": 12,
+          "normal": {
+            "clock": 91098,
+            "tile": 147,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89950,
+            "tile": 147,
+            "watched": true,
+            "pulses": 9,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 90,
+          "armed": 12,
+          "normal": {
+            "clock": 91692,
+            "tile": 148,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89942,
+            "tile": 147,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 91,
+          "armed": 12,
+          "normal": {
+            "clock": 92229,
+            "tile": 146,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91080,
+            "tile": 146,
+            "watched": true,
+            "pulses": 10,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 92,
+          "armed": 12,
+          "normal": {
+            "clock": 91072,
+            "tile": 146,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89925,
+            "tile": 146,
+            "watched": true,
+            "pulses": 13,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 93,
+          "armed": 12,
+          "normal": {
+            "clock": 91074,
+            "tile": 146,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90489,
+            "tile": 146,
+            "watched": true,
+            "pulses": 9,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 94,
+          "armed": 12,
+          "normal": {
+            "clock": 91629,
+            "tile": 145,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90481,
+            "tile": 146,
+            "watched": true,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 95,
+          "armed": 12,
+          "normal": {
+            "clock": 91619,
+            "tile": 145,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90472,
+            "tile": 145,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 96,
+          "armed": 12,
+          "normal": {
+            "clock": 96211,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90463,
+            "tile": 145,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 97,
+          "armed": 12,
+          "normal": {
+            "clock": 92176,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91601,
+            "tile": 144,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 98,
+          "armed": 12,
+          "normal": {
+            "clock": 91593,
+            "tile": 144,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91018,
+            "tile": 144,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 99,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91009,
+            "tile": 144,
+            "watched": true,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 100,
+          "armed": 12,
+          "normal": {
+            "clock": 106018,
+            "tile": 169,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 106015,
+            "tile": 169,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        }
+      ]
+    },
+    {
+      "scene": "dual",
+      "frames": 101,
+      "comparisons": 100,
+      "calls": 27,
+      "earlier": 35,
+      "extra": 3,
+      "max_saved": 2884,
+      "events": [
+        {
+          "frame": 1,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 2,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 3,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 4,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 5,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 6,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 7,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 8,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 9,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 10,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 11,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 12,
+          "armed": 12,
+          "normal": {
+            "clock": 92740,
+            "tile": 144,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92740,
+            "tile": 144,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 13,
+          "armed": 12,
+          "normal": {
+            "clock": 93331,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 93331,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 14,
+          "armed": 12,
+          "normal": {
+            "clock": 92739,
+            "tile": 144,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92739,
+            "tile": 144,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 15,
+          "armed": 12,
+          "normal": {
+            "clock": 93350,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 93350,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 16,
+          "armed": 12,
+          "normal": {
+            "clock": 92200,
+            "tile": 145,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92200,
+            "tile": 145,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 17,
+          "armed": 12,
+          "normal": {
+            "clock": 91046,
+            "tile": 145,
+            "watched": false,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91046,
+            "tile": 145,
+            "watched": false,
+            "pulses": 12,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 18,
+          "armed": 12,
+          "normal": {
+            "clock": 91045,
+            "tile": 145,
+            "watched": false,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91045,
+            "tile": 145,
+            "watched": false,
+            "pulses": 12,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 19,
+          "armed": 12,
+          "normal": {
+            "clock": 92197,
+            "tile": 145,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92197,
+            "tile": 145,
+            "watched": false,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 20,
+          "armed": 12,
+          "normal": {
+            "clock": 92776,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92776,
+            "tile": 145,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 21,
+          "armed": 12,
+          "normal": {
+            "clock": 92210,
+            "tile": 146,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92210,
+            "tile": 146,
+            "watched": false,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 22,
+          "armed": 12,
+          "normal": {
+            "clock": 91665,
+            "tile": 147,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91665,
+            "tile": 147,
+            "watched": false,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 23,
+          "armed": 12,
+          "normal": {
+            "clock": 92233,
+            "tile": 147,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92233,
+            "tile": 147,
+            "watched": false,
+            "pulses": 8,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 24,
+          "armed": 12,
+          "normal": {
+            "clock": 91660,
+            "tile": 147,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91660,
+            "tile": 147,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 25,
+          "armed": 12,
+          "normal": {
+            "clock": 91688,
+            "tile": 148,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91688,
+            "tile": 148,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 26,
+          "armed": 12,
+          "normal": {
+            "clock": 92822,
+            "tile": 147,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92822,
+            "tile": 147,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 27,
+          "armed": 12,
+          "normal": {
+            "clock": 92258,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92258,
+            "tile": 148,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 28,
+          "armed": 12,
+          "normal": {
+            "clock": 92266,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92266,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 29,
+          "armed": 12,
+          "normal": {
+            "clock": 92274,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92274,
+            "tile": 148,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 30,
+          "armed": 12,
+          "normal": {
+            "clock": 93431,
+            "tile": 148,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 93431,
+            "tile": 148,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 31,
+          "armed": 12,
+          "normal": {
+            "clock": 99766,
+            "tile": 172,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 99766,
+            "tile": 172,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 32,
+          "armed": 12,
+          "normal": {
+            "clock": 92904,
+            "tile": 150,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92904,
+            "tile": 150,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 33,
+          "armed": 12,
+          "normal": {
+            "clock": 91181,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91160,
+            "tile": 150,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 34,
+          "armed": 12,
+          "normal": {
+            "clock": 90612,
+            "tile": 151,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90612,
+            "tile": 151,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 35,
+          "armed": 12,
+          "normal": {
+            "clock": 90621,
+            "tile": 151,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90041,
+            "tile": 151,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 36,
+          "armed": 12,
+          "normal": {
+            "clock": 90630,
+            "tile": 152,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90630,
+            "tile": 152,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 37,
+          "armed": 12,
+          "normal": {
+            "clock": 90637,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90622,
+            "tile": 151,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 38,
+          "armed": 12,
+          "normal": {
+            "clock": 91204,
+            "tile": 152,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90068,
+            "tile": 152,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 39,
+          "armed": 12,
+          "normal": {
+            "clock": 91213,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90639,
+            "tile": 152,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 40,
+          "armed": 12,
+          "normal": {
+            "clock": 91221,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90647,
+            "tile": 152,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 41,
+          "armed": 12,
+          "normal": {
+            "clock": 91805,
+            "tile": 153,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91805,
+            "tile": 153,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 42,
+          "armed": 12,
+          "normal": {
+            "clock": 93536,
+            "tile": 153,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92960,
+            "tile": 153,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 43,
+          "armed": 12,
+          "normal": {
+            "clock": 98147,
+            "tile": 177,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 97571,
+            "tile": 177,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 44,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 45,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 128845,
+            "tile": 232,
+            "watched": true,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 46,
+          "armed": 12,
+          "normal": {
+            "clock": 125987,
+            "tile": 233,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 124843,
+            "tile": 233,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 47,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 126002,
+            "tile": 234,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 48,
+          "armed": 12,
+          "normal": {
+            "clock": 127729,
+            "tile": 234,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 124847,
+            "tile": 233,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 49,
+          "armed": 12,
+          "normal": {
+            "clock": 128888,
+            "tile": 234,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 126004,
+            "tile": 234,
+            "watched": true,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 50,
+          "armed": 12,
+          "normal": {
+            "clock": 127733,
+            "tile": 234,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 127733,
+            "tile": 234,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 51,
+          "armed": 12,
+          "normal": {
+            "clock": 129461,
+            "tile": 234,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 129461,
+            "tile": 234,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 52,
+          "armed": 12,
+          "normal": {
+            "clock": 131191,
+            "tile": 234,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 131191,
+            "tile": 234,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 53,
+          "armed": 12,
+          "normal": {
+            "clock": 132349,
+            "tile": 234,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 131776,
+            "tile": 234,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 54,
+          "armed": 12,
+          "normal": {
+            "clock": 134650,
+            "tile": 234,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 133506,
+            "tile": 234,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 55,
+          "armed": 12,
+          "normal": {
+            "clock": 136379,
+            "tile": 234,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 136379,
+            "tile": 234,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 56,
+          "armed": 12,
+          "normal": {
+            "clock": 138109,
+            "tile": 234,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 137536,
+            "tile": 234,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 57,
+          "armed": 12,
+          "normal": {
+            "clock": 140412,
+            "tile": 258,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 139266,
+            "tile": 258,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 58,
+          "armed": 12,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 142141,
+            "tile": 258,
+            "watched": true,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 59,
+          "armed": 12,
+          "normal": {
+            "clock": 98761,
+            "tile": 179,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 98185,
+            "tile": 179,
+            "watched": true,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 60,
+          "armed": 12,
+          "normal": {
+            "clock": 92431,
+            "tile": 155,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91854,
+            "tile": 155,
+            "watched": true,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 61,
+          "armed": 12,
+          "normal": {
+            "clock": 91276,
+            "tile": 155,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90702,
+            "tile": 155,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 62,
+          "armed": 12,
+          "normal": {
+            "clock": 90699,
+            "tile": 155,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89553,
+            "tile": 155,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 63,
+          "armed": 12,
+          "normal": {
+            "clock": 91268,
+            "tile": 154,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90121,
+            "tile": 155,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 64,
+          "armed": 12,
+          "normal": {
+            "clock": 90690,
+            "tile": 154,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90690,
+            "tile": 154,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 65,
+          "armed": 12,
+          "normal": {
+            "clock": 91260,
+            "tile": 154,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90705,
+            "tile": 155,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 66,
+          "armed": 12,
+          "normal": {
+            "clock": 90681,
+            "tile": 154,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90106,
+            "tile": 154,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 67,
+          "armed": 12,
+          "normal": {
+            "clock": 89532,
+            "tile": 154,
+            "watched": false,
+            "pulses": 11,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89529,
+            "tile": 154,
+            "watched": true,
+            "pulses": 14,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 68,
+          "armed": 12,
+          "normal": {
+            "clock": 89533,
+            "tile": 154,
+            "watched": false,
+            "pulses": 11,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89526,
+            "tile": 154,
+            "watched": true,
+            "pulses": 15,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 69,
+          "armed": 12,
+          "normal": {
+            "clock": 91239,
+            "tile": 153,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90091,
+            "tile": 153,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 70,
+          "armed": 12,
+          "normal": {
+            "clock": 91233,
+            "tile": 153,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90680,
+            "tile": 154,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 71,
+          "armed": 12,
+          "normal": {
+            "clock": 92407,
+            "tile": 154,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90080,
+            "tile": 153,
+            "watched": true,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 72,
+          "armed": 12,
+          "normal": {
+            "clock": 91223,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90649,
+            "tile": 153,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 73,
+          "armed": 12,
+          "normal": {
+            "clock": 91217,
+            "tile": 152,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91217,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 74,
+          "armed": 12,
+          "normal": {
+            "clock": 91210,
+            "tile": 152,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91210,
+            "tile": 152,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 75,
+          "armed": 12,
+          "normal": {
+            "clock": 91203,
+            "tile": 152,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90055,
+            "tile": 152,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 76,
+          "armed": 12,
+          "normal": {
+            "clock": 91198,
+            "tile": 151,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90049,
+            "tile": 152,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 77,
+          "armed": 12,
+          "normal": {
+            "clock": 92339,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92339,
+            "tile": 151,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 78,
+          "armed": 12,
+          "normal": {
+            "clock": 91183,
+            "tile": 151,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90053,
+            "tile": 152,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 79,
+          "armed": 12,
+          "normal": {
+            "clock": 90602,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 89455,
+            "tile": 151,
+            "watched": true,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 80,
+          "armed": 12,
+          "normal": {
+            "clock": 91179,
+            "tile": 151,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90603,
+            "tile": 151,
+            "watched": true,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 81,
+          "armed": 12,
+          "normal": {
+            "clock": 90588,
+            "tile": 150,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90588,
+            "tile": 150,
+            "watched": false,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 82,
+          "armed": 12,
+          "normal": {
+            "clock": 91155,
+            "tile": 150,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90006,
+            "tile": 150,
+            "watched": true,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 83,
+          "armed": 12,
+          "normal": {
+            "clock": 90573,
+            "tile": 149,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 90016,
+            "tile": 150,
+            "watched": true,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 84,
+          "armed": 12,
+          "normal": {
+            "clock": 91138,
+            "tile": 149,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91138,
+            "tile": 149,
+            "watched": false,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 85,
+          "armed": 12,
+          "normal": {
+            "clock": 91130,
+            "tile": 149,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91130,
+            "tile": 149,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 86,
+          "armed": 12,
+          "normal": {
+            "clock": 98024,
+            "tile": 172,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 98024,
+            "tile": 172,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 87,
+          "armed": 12,
+          "normal": {
+            "clock": 91689,
+            "tile": 148,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91689,
+            "tile": 148,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 88,
+          "armed": 12,
+          "normal": {
+            "clock": 98009,
+            "tile": 171,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 98009,
+            "tile": 171,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 89,
+          "armed": 12,
+          "normal": {
+            "clock": 91098,
+            "tile": 147,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91098,
+            "tile": 147,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 90,
+          "armed": 12,
+          "normal": {
+            "clock": 91692,
+            "tile": 148,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91692,
+            "tile": 148,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 91,
+          "armed": 12,
+          "normal": {
+            "clock": 92229,
+            "tile": 146,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92229,
+            "tile": 146,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 92,
+          "armed": 12,
+          "normal": {
+            "clock": 91072,
+            "tile": 146,
+            "watched": false,
+            "pulses": 6,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91072,
+            "tile": 146,
+            "watched": false,
+            "pulses": 7,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 93,
+          "armed": 12,
+          "normal": {
+            "clock": 91074,
+            "tile": 146,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91074,
+            "tile": 146,
+            "watched": false,
+            "pulses": 5,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 94,
+          "armed": 12,
+          "normal": {
+            "clock": 91629,
+            "tile": 145,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91629,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 95,
+          "armed": 12,
+          "normal": {
+            "clock": 91619,
+            "tile": 145,
+            "watched": false,
+            "pulses": 3,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91619,
+            "tile": 145,
+            "watched": false,
+            "pulses": 4,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 96,
+          "armed": 12,
+          "normal": {
+            "clock": 96211,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 96211,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 97,
+          "armed": 12,
+          "normal": {
+            "clock": 92176,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 92176,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 98,
+          "armed": 12,
+          "normal": {
+            "clock": 91593,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 91593,
+            "tile": 144,
+            "watched": false,
+            "pulses": 2,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 99,
+          "armed": 12,
+          "normal": {
+            "clock": 160377,
+            "tile": 274,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 160377,
+            "tile": 274,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 13
+          }
+        },
+        {
+          "frame": 100,
+          "armed": 12,
+          "normal": {
+            "clock": 106018,
+            "tile": 169,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": 106018,
+            "tile": 169,
+            "watched": false,
+            "pulses": 1,
+            "clocks": 186624,
+            "setup": 13
+          }
+        }
+      ]
+    },
+    {
+      "scene": "empty",
+      "frames": 101,
+      "comparisons": 100,
+      "calls": 17,
+      "earlier": 0,
+      "extra": 0,
+      "max_saved": 0,
+      "events": [
+        {
+          "frame": 1,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 2,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 3,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 4,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 5,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 6,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 7,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 8,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 9,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 10,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 11,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 12,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 13,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 14,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 15,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 16,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 17,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 18,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 19,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 20,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 21,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 22,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 23,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 24,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 25,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 26,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 27,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 28,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 29,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 30,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 31,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 32,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 33,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 34,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 35,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 36,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 37,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 38,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 39,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 40,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 41,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 42,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 43,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 44,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 45,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 46,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 47,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 48,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 49,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 50,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 51,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 52,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 53,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 54,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 55,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 56,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 57,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 58,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 59,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 60,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 61,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 62,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 63,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 64,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 65,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 66,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 67,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 68,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 69,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 70,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 71,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 72,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 73,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 74,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 75,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 76,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 77,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 78,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 79,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 80,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 81,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 82,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 83,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 84,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 85,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 86,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 87,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 88,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 89,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 90,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 91,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 92,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 93,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 94,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 95,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 96,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 97,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 98,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 99,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        },
+        {
+          "frame": 100,
+          "armed": 0,
+          "normal": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          },
+          "predict": {
+            "clock": null,
+            "tile": null,
+            "watched": false,
+            "pulses": 0,
+            "clocks": 186624,
+            "setup": 0
+          }
+        }
+      ]
+    }
+  ]
+}

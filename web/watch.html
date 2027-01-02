@@ -11,8 +11,8 @@
 </head>
 <body>
   <header>
-    <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M2 2h12v12H2zM18 2h12v12H18zM2 18h12v12H2z"/><path fill="#f3b35e" d="m24 16 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>OPTIMUS <i>/</i> GRID <b>0.4</b></div>
-    <nav><a href="/motion" id="rig">Beweging</a><a href="/" id="sim">Raster</a><a href="https://github.com/Bootj05/optimus-grid-surprise-demo/pull/1" target="_blank" rel="noopener noreferrer">GitHub <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11 11 1 M2 1H11V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></nav>
+    <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M2 2h12v12H2zM18 2h12v12H18zM2 18h12v12H2z"/><path fill="#f3b35e" d="m24 16 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>OPTIMUS <i>/</i> GRID <b>0.5</b></div>
+    <nav><a href="/forecast" id="branches">Scenario’s</a><a href="/motion" id="rig">Beweging</a><a href="/" id="sim">Raster</a><a href="https://github.com/Bootj05/optimus-grid-surprise-demo/pull/1" target="_blank" rel="noopener noreferrer">GitHub <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11 11 1 M2 1H11V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></nav>
   </header>
   <main>
     <div class="intro">
@@ -63,7 +63,7 @@
       <summary>Hoe lees ik deze proef?</summary>
       <div class="help">
         <p><b>Links</b> worden alle pixels op hun oorspronkelijke resolutie vergeleken met het beeldmodel. Oranje markeert een afwijking. Sterker contrast krijgt een fellere kleur en betekent op zichzelf geen gevaar.</p>
-        <p><b>Rechts</b> zie je precies de modelsnapshot die NanoDet las. De kaders horen bij dat bronframe. Een stippellijn betekent dat de inhoud van de betreffende tegels inmiddels veranderde. Bij eigen video met <b>--motion</b> toont de extra tab <b>Sporen</b> schattingen op het huidige model. De nummering is tijdelijk. Een stippellijn is daar een voorspelling sinds de laatste meting.</p>
+        <p><b>Rechts</b> zie je precies de modelsnapshot die NanoDet las. De kaders horen bij dat bronframe. Een stippellijn betekent dat de inhoud van de betreffende tegels inmiddels veranderde. Bij eigen video met <b>--motion</b> toont de extra tab <b>Sporen</b> schattingen op het huidige model. De nummering is tijdelijk. Een stippellijn is daar een voorspelling sinds de laatste meting. Met <b>--predict</b> zie je ook de geselecteerde modeltegels en de posities over 350 ms. Groen staat voor doorbewegen, geel voor afremmen en paars voor omkeren.</p>
         <p><b>Beeldmodel</b> toont het actuele geheugen. Bij <b>Ouderdom</b> kleuren oudere tegels paars. De tijd tot aandacht loopt vanaf verwerking van een gedecodeerd beeld. De tijdlijn toont in oranje de camera en in groen de bron van de laatste afgeronde analyse.</p>
         <p id="credit"></p>
       </div>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Optimus Grid · Aandacht verdelen</title>
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/watch.css">
+  <link rel="stylesheet" href="/forecast.css">
+  <script defer src="/forecast.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M2 2h12v12H2zM18 2h12v12H2zM2 18h12v12H2z"/><path fill="#f3b35e" d="m24 16 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>OPTIMUS <i>/</i> GRID <b>0.5</b></div>
+    <nav><a href="/motion" class="local">Beweging</a><a href="/watch" class="local">Videolab</a><a href="https://github.com/Bootj05/optimus-grid-surprise-demo/pull/1" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="kicker">Voorspellend kijken &nbsp; / &nbsp; 3D-proef</p>
+        <h1>Waar kijkt de robot straks?</h1>
+        <p class="lead" id="lead">De bal verdwijnt achter een kist. Wat gebeurt er uit het zicht?</p>
+      </div>
+      <label class="picker">Scène
+        <select id="scene">
+          <option value="bounce">Terugkaatsing</option>
+          <option value="pass">Rechtdoor</option>
+          <option value="dual">Twee ballen</option>
+          <option value="stop">Stil achter de kist</option>
+          <option value="approach">Naar de camera</option>
+          <option value="empty">Lege hal</option>
+        </select>
+      </label>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <div class="workspace">
+      <article class="view">
+        <div class="panel-head"><h2><i class="led"></i><span id="phase">Opname laden…</span></h2>
+          <div class="switches"><button id="probes" aria-pressed="true" class="layer">Tegels</button><button id="truth" class="layer" aria-pressed="false">Werkelijkheid</button></div>
+        </div>
+        <div class="screen">
+          <canvas id="camera" width="1152" height="648" aria-label="Opname met de voorspellingen en de daadwerkelijk gecontroleerde modeltegels"></canvas>
+          <span class="stamp" id="stamp"></span>
+        </div>
+        <div class="key"><span class="old">◇ &nbsp;0.4</span><span class="current">○ &nbsp;0.5 nu</span><span>⇢ &nbsp;over 350 ms</span><span id="ground" hidden>＋ &nbsp;werkelijk</span></div>
+      </article>
+      <article class="allocation">
+        <div class="panel-head"><h2>Aandacht per spoor</h2><b id="pool"></b></div>
+        <div class="body">
+          <div id="groups"></div>
+          <div id="notice"></div>
+          <div class="total">
+            <div class="line"><small>Herkenningen in hele proef</small><span id="limit"></span></div>
+            <div class="calls"><span>0.4</span><div><i id="oldbar"></i></div><b id="oldcalls"></b></div>
+            <div class="calls"><span>0.5</span><div><i id="newbar"></i></div><b id="newcalls"></b></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="transport">
+      <div class="players"><button id="play">Afspelen</button><button id="prev" aria-label="Vorig frame">‹</button><button id="next" aria-label="Volgend frame">›</button></div>
+      <div class="rail">
+        <div class="rail-head"><span id="frame"></span><span id="time"></span></div>
+        <div class="track"><canvas id="ticks" width="1440" height="48"></canvas><input id="seek" type="range" min="0" max="100" step="1" value="63" aria-label="Kies frame"></div>
+      </div>
+      <label><select id="speed" aria-label="Afspeelsnelheid"><option value=".25">¼×</option><option value=".5" selected>½×</option><option value="1">1×</option><option value="2">2×</option></select></label>
+    </div>
+    <div class="options">
+      <div class="toggle" role="group" aria-label="Welke detectorplanning?">
+        <button data-mode="matched" aria-pressed="true">Zelfde frames</button>
+        <button data-mode="adaptive" aria-pressed="false">Zelf plannen</button>
+        <button data-mode="flat" aria-pressed="false" hidden>Zonder gevolg</button>
+      </div>
+      <div id="moments" aria-label="Spring naar een moment"></div>
+    </div>
+    <details id="hardware" hidden>
+      <summary>Hardwareproef · <span id="irqSummary"></span></summary>
+      <div class="help">
+        <p>De voorspeller mag maximaal twaalf tegels voor het volgende beeld klaarzetten. Daar wekt één sterk pixelverschil de processor. De normale drempel van vier blijft overal gelden. Het signaal blijft staan tot de processor het bevestigt.</p>
+        <p>Dit is een aparte simulatie van de SystemVerilog-kern op dezelfde scène, met een eigen herkenningsbudget van vijf aanvragen per seconde en een buffer van twee. De klokteller begint bij het eerste pixelpaar. De berekening van het verwachte beeld en het klaarzetten van de kaart vallen erbuiten.</p>
+      </div>
+      <div class="stats">
+        <div><small>Frame</small><output id="rtlFrame"></output></div>
+        <div><small>Eerste signaal normaal</small><output id="ordinary"></output></div>
+        <div><small>Met voorselectie</small><output id="armed"></output></div>
+        <div><small>Kloktikken eerder</small><output id="gain"></output></div>
+      </div>
+      <p class="help" id="rtlNote"></p>
+    </details>
+    <details>
+      <summary>Hoe lees je de proef?</summary>
+      <div class="help">
+        <p><b>Eerst kijken, dan herkennen.</b> Alle pixels gaan door het grid. De gekleurde tegels zijn extra controles in het bijgewerkte beeldmodel. De lijnen laten de drie verwachtingen vlak vóór de herkenning zien. Een wit kader is een meting op dit frame. De stippen zijn schattingen.</p>
+        <p><b>Gewicht</b> geeft aan hoeveel steun een pad heeft. De onzekerheid groeit als meerdere paden aannemelijk zijn en een meting uitblijft. <b>Gevolg</b> telt zwaarder bij een groot, groeiend object dat onderin het midden van het beeld dreigt te komen. De getallen zijn relatieve scores, zonder gekalibreerde botsingskansen.</p>
+        <p><b>Zelfde frames</b> geeft 0.5 precies de modelbeelden van 0.4. <b>Zelf plannen</b> laat het systeem met hetzelfde plafond kiezen en houdt ruimte vrij voor de extra berekeningen. De streepjes op de tijdlijn zijn detectoroproepen van 0.4 boven en 0.5 onder. Vergelijk bij <b>Twee ballen</b> de tegelverdeling met en zonder de weging van gevolgen.</p>
+        <p><b>Werkelijkheid</b> toont de positie van de achterste bal uit de simulatie, ook achter de kist. Alleen de beoordelaar krijgt die positie. Dit is een opname van een berekende proef met bewegende camera en kleurherkenning. De werkelijke videometingen met NanoDet staan in <a href="https://github.com/Bootj05/optimus-grid-surprise-demo/tree/feature/full-field-attention-lab/docs/forecast">het meetrapport</a>.</p>
+      </div>
+    </details>
+  </main>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Vervolgstappen
 
+Het [scenariolab van 0.5](forecast/README.md) verdeelt extra tegelcontroles over drie mogelijke bewegingen per spoor. De [hardwarekern](../hardware/README.md) verwerkt pixelparen en kan al tijdens een beeld een interrupt geven. De eerste proeven tonen ook vier extra meldingen. De volgende stap is het apart meten van die meldingen bij sensorruis en het bouwen van een zelfstandig geheugenpad op een bord.
+
 Het [bewegingslab van 0.4](motion/README.md) test nu eigen camerabeweging, kort objectgeheugen en afwijkingen van een voorspelling. De [videoproeven van 0.3](vision/README.md) tonen afzonderlijke aandacht en neurale herkenning, inclusief een vertraagde worker, een gecontroleerde korte gebeurtenis en een CPU-vergelijking. De volgende vragen zijn nog open.
 
 ## Wanneer is selectief verversen beter?
@@ -8,7 +10,7 @@ Vergelijk op langere, vooraf apart gehouden opnamen een vaste timer, volledige v
 
 ## Beweging en onzekerheid
 
-Test de huidige correctie bij verplaatsing met sterke parallax, weinig textuur, reflecties en bewegende voorgronden. Bepaal op vooraf gescheiden opnamen hoe vaak het signaal ten onrechte afgaat. Bij één van de vijf gewone doorgangen in 0.4 was er een onterechte melding. Meet ook hoe vaak twee kruisende objecten van spoor wisselen. Kalibreer de onzekerheidsstraal voordat je er een waarschijnlijkheid aan verbindt. Onderzoek of extra controles binnen een vast CPU-budget nog iets opleveren.
+Test de huidige correctie bij verplaatsing met sterke parallax, weinig textuur, reflecties en bewegende voorgronden. Bepaal op vooraf gescheiden opnamen hoe vaak het signaal ten onrechte afgaat. Bij één van de vijf gewone doorgangen in 0.4 was er een onterechte melding. Meet ook hoe vaak twee kruisende objecten van spoor wisselen. Kalibreer de onzekerheidsstraal voordat je er een waarschijnlijkheid aan verbindt. Herhaal de budgetproef op andere videobronnen met wisselende starttijd en langere afdekkingen. Beoordeel hoe vaak de verkeerde identiteit behouden blijft.
 
 ## Python of C++?
 

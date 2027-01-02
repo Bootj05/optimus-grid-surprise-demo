@@ -1,5 +1,7 @@
 # Architectuur van de rastersimulator
 
+De [0.5-voorspeller](forecast/README.md) verdeelt de extra controles over bewegingsscenario’s. De [hardware-interface](../hardware/README.md) verwerkt gelijktijdige camera- en modelpixels en kan een interrupt geven.
+
 Dit document beschrijft de zes gesimuleerde strategieën. Het [bewegingslab](motion/README.md) gebruikt een aparte 3D-testwereld en schat de beweging uitsluitend uit model- en camerapixels. [Het videolab](vision/README.md) heeft een aparte uitvoering met BGR-beelden, een begrensde wachtrij, NanoDet en een optionele C++-scan.
 
 ## Doel van het experiment

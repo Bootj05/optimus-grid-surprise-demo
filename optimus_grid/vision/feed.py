@@ -9,12 +9,14 @@ from .stream import stream
 
 
 class Feed:
-    def __init__(self, path, limit, detector, native=False, motion=False, feedback=False):
+    def __init__(self, path, limit, detector, native=False, motion=False, feedback=False, *,
+                 predict=False, tiles=12, hz=5.):
         self.path = path
         self.limit = limit
         self.detector = detector
         self.native = native
-        self.motion = motion or feedback
+        self.motion = motion or feedback or predict
+        self.predict, self.tiles, self.hz = predict, tiles, hz
         self.feedback = feedback
         if native:
             from .native import kernel
@@ -43,7 +45,7 @@ class Feed:
             try:
                 for packet in stream(self.path, self.limit, self.detector, delay_ms,
                                      previews=True, stop=stop, native=self.native, motion=self.motion,
-                                     feedback=self.feedback):
+                                     feedback=self.feedback, predict=self.predict, tiles=self.tiles, hz=self.hz):
                     send(packet)
             except Exception as exc:
                 send(dict(type="error", error=str(exc)))

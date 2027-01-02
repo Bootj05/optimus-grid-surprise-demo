@@ -85,7 +85,7 @@ def _fit(previous, current):
     return Motion("warped", matrix, n)
 
 
-def predict(memory, frame):
+def predict(memory, frame, packed=False):
     """Return expected pixels, a validity mask and a previous→current mapping."""
     h, w = frame.shape[:2]
     prev = cv2.cvtColor(memory, cv2.COLOR_BGR2GRAY)
@@ -99,8 +99,16 @@ def predict(memory, frame):
         return memory, None, motion
     expected, valid = memory, None
     if motion.moved:
-        expected = cv2.warpPerspective(memory, motion.matrix, (w, h))
-        coverage = cv2.warpPerspective(np.full((h, w), 255, np.uint8), motion.matrix, (w, h))
+        if packed:
+            # The opaque alpha channel transports exactly the same coverage
+            # as warping a separate white plane with zero border.
+            bgra = cv2.cvtColor(memory, cv2.COLOR_BGR2BGRA)
+            warped = cv2.warpPerspective(bgra, motion.matrix, (w, h))
+            expected = cv2.cvtColor(warped, cv2.COLOR_BGRA2BGR)
+            coverage = cv2.extractChannel(warped, 3)
+        else:
+            expected = cv2.warpPerspective(memory, motion.matrix, (w, h))
+            coverage = cv2.warpPerspective(np.full((h, w), 255, np.uint8), motion.matrix, (w, h))
         valid = coverage == 255
     diff = gray[::6, ::6].astype(np.int16) - cv2.cvtColor(expected[::6, ::6], cv2.COLOR_BGR2GRAY)
     if valid is not None:

@@ -130,7 +130,7 @@ class World:
     """Camera 0 sweeps in yaw. Camera 1 looks over the case from an elevated mount."""
 
     def __init__(self, scene="pass", camera=0, seed=7):
-        if scene not in SCENES or camera not in (0, 1):
+        if scene not in (*SCENES, "stop", "dual") or camera not in (0, 1):
             raise ValueError("unknown fixture")
         self.scene, self.camera = scene, camera
         self.origin = np.array([0., 1.58, 0.] if camera == 0 else [0., 13., 5.3])
@@ -144,7 +144,7 @@ class World:
         self.back = cv2.GaussianBlur(stage.image, (5, 5), .95)
         stage.image[:] = 0
         if scene != "approach":
-            stage.barrier(scene == "bounce")
+            stage.barrier(scene in ("bounce", "dual"))
         self.front = stage.image
         self.mask = (self.front[:, :, 0] > 0).astype(np.uint8)*255
         self.reference = np.linalg.inv(stage.k @ stage.view)
@@ -166,8 +166,10 @@ class World:
         position, center, visible = None, None, 0.
         if self.scene != "empty":
             x, z = (t-2.5)*self.speed, 7.8
-            if self.scene == "bounce" and x > 0:
+            if self.scene in ("bounce", "dual") and x > 0:
                 x = -.88*x
+            if self.scene == "stop":
+                x = min(0., x)
             if self.scene == "approach":
                 x, z = .55, 11.6 - 1.58*t
             position = (x, z)
@@ -177,6 +179,11 @@ class World:
             visible = _sphere(back, barrier, ball, center, lens, (x if self.scene != "approach" else z)/R,
                               self.scene == "approach")
         back = cv2.add(front, cv2.multiply(back, cv2.cvtColor(255-alpha, cv2.COLOR_GRAY2BGR), scale=1/255))
+        if self.scene == "dual":
+            # A second object rolls towards the camera in front of the case.
+            near = np.array([1.54-.25*t, R, 4.65-.36*t]) - self.origin
+            projected = lens @ near
+            _sphere(back, np.zeros_like(barrier), near, projected[:2]/projected[2], lens, near[2]/R, True)
         if light:
             back = cv2.add(back, (light, light, light, 0))
         return back, Truth(center, visible, position, yaw, light)

@@ -33,11 +33,15 @@ def preview(frame, width=512):
 
 
 def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, stop=None, native=False,
-           preview_width=512, motion=False, feedback=False):
+           preview_width=512, motion=False, feedback=False, predict=False, tiles=12, hz=5.):
     """Emit telemetry. A slow network reader must consume via the lossy display channel."""
-    motion = motion or feedback
-    grid = VideoGrid(native=native, motion=motion)
-    memory = TrackMemory() if motion else None
+    motion = motion or feedback or predict
+    grid = VideoGrid(native=native, motion=motion, packed=predict)
+    if predict:
+        from .forecast import ScenarioMemory
+        memory = ScenarioMemory(tiles, hz)
+    else:
+        memory = TrackMemory() if motion else None
     warps = uncertain = exposed = corrections = 0
     surprises = []
     worker = Recognizer(detect, delay_ms)
@@ -86,7 +90,9 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
             if stop is not None and stop.is_set():
                 return
             received = perf_counter()
-            if memory is not None:
+            if predict:
+                update = memory.step(grid, frame.image, frame.pts_ms, publish)
+            elif memory is not None:
                 update = memory.step(grid, frame.image, frame.pts_ms, publish, feedback=feedback)
             else:
                 update = grid.step(frame.image, frame.pts_ms, publish)
@@ -126,6 +132,7 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
                 "size": [w, h], "tile": grid.tile, "camera": preview(frame.image, preview_width),
                 "model": preview(grid.image, preview_width), "last": last,
                 "motion": update.motion.report(w, h) if update.motion else None,
+                "forecast": memory.plan if predict else [],
                 "tracks": memory.view() if memory is not None else [],
                 "revealed": np.flatnonzero(update.signal.revealed).tolist() if update.signal.revealed is not None else [],
                 "surprise": update.signal.unexpected,
@@ -142,7 +149,9 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
         count = grid.index + 1
         yield {
             "type": "summary", "frames": count, "delay_ms": delay_ms, "native": native,
-            "motion": dict(feedback=feedback, surprises=surprises, warps=warps, uncertain=uncertain, exposure_corrections=corrections,
+            "forecast": dict(tiles=tiles, hz=hz, probes=memory.probes, denied=memory.budget.denied)
+                        if predict else None,
+            "motion": dict(feedback=feedback or predict, surprises=surprises, warps=warps, uncertain=uncertain, exposure_corrections=corrections,
                            revealed_tiles=exposed, created=memory.created, discarded=memory.discarded)
                       if memory is not None else None,
             "elapsed_ms": round((perf_counter() - started) * 1000, 2),
