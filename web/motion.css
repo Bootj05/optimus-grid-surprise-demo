@@ -82,7 +82,7 @@ button:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-
  .playback{flex:1}#play{width:auto}.shortcuts span{display:none}.shortcuts button{font-size:12px;padding:0 8px}
  #speed{padding:0 6px}.shortcuts{margin-top:10px}.kicker{font-size:10px}
 }
-@media(max-width:380px){nav a:nth-child(2){display:none}.tabs button{font-size:11px}.tabs{gap:9px}.led{display:none}}
+@media(max-width:380px){.tabs button{font-size:11px}.tabs{gap:9px}.led{display:none}}
 #stamp.alarm{background:#ff89ad;color:#30051b}
 @media(min-width:921px){.intro .lead{max-width:670px}}
 @media(max-width:700px){.layout .primary{order:0}.layout .check{order:1}}

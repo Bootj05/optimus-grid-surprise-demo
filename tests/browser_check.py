@@ -31,6 +31,12 @@ def check(page, address):
     expect(page.locator("#meaning")).to_contain_text("oudste tegel")
     page.set_viewport_size({"width": 390, "height": 844})
     assert page.evaluate("document.body.scrollWidth") <= 390
+    wide = page.add_style_tag(content='body {font-family: "DejaVu Sans", sans-serif}')
+    for width in (360, 390, 412):
+        page.set_viewport_size({"width": width, "height": 844})
+        assert page.evaluate("document.body.scrollWidth") <= width
+    wide.evaluate("style => style.remove()")
+    page.set_viewport_size({"width": 390, "height": 844})
     page.locator("#overlay").click()
     expect(page.locator("#overlay")).to_have_attribute("aria-pressed", "false")
     page.locator("#play").click()
