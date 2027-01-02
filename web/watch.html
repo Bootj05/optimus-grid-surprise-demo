@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Optimus Grid · Videolab</title>
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/watch.css">
+  <script defer src="/watch.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M2 2h12v12H2zM18 2h12v12H18zM2 18h12v12H2z"/><path fill="#f3b35e" d="m24 16 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>OPTIMUS <i>/</i> GRID <b>0.5</b></div>
+    <nav><a href="/forecast" id="branches">Scenario’s</a><a href="/motion" id="rig">Beweging</a><a href="/" id="sim">Raster</a><a href="https://github.com/Bootj05/optimus-grid-surprise-demo/pull/1" target="_blank" rel="noopener noreferrer">GitHub <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11 11 1 M2 1H11V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></nav>
+  </header>
+  <main>
+    <div class="intro">
+      <div><p class="kicker" id="source">VIDEOLAB</p><h1>Aandacht vóór herkenning</h1>
+      <p class="lead">Vertraag de herkenner en kijk hoeveel beelden het raster intussen verwerkt.</p></div>
+      <div class="controls"><select id="scene" aria-label="Videoproef" hidden><option value="street">Kruispunt</option><option value="pulse">100 ms in beeld</option></select><div class="toggle" aria-label="Extra wachttijd per herkenning" role="group">
+        <button data-delay="0" aria-pressed="false">Normaal</button>
+        <button data-delay="500" aria-pressed="true">+500 ms</button>
+      </div></div>
+    </div>
+    <p id="pulse-note" hidden>Montageproef · Twee extra voetgangers verschijnen rechts in frame 3 en 4. <button id="moment">Naar de verschijning</button><button id="proof">Naar de uitkomst</button></p>
+    <p id="error" role="alert" hidden></p>
+    <section class="pair" aria-label="Twee momenten uit dezelfde video">
+      <article>
+        <div class="panel-head"><h2><i class="led"></i> Camera</h2><button class="layer" id="overlay" aria-pressed="true">Raster aan</button></div>
+        <div class="screen"><canvas id="camera" aria-label="Camera met oranje afwijkingen per tegel"></canvas><span class="stamp" id="now">—</span></div>
+        <div class="legend"><i></i><span id="focus">De volledige opname wordt vergeleken.</span></div>
+      </article>
+      <article class="right">
+        <div class="panel-head"><div class="tabs" role="group" aria-label="Modelweergave">
+          <button data-view="result" aria-pressed="true">Herkenning</button>
+          <button data-view="model" aria-pressed="false">Beeldmodel</button>
+          <button data-view="tracks" id="track-view" aria-pressed="false" hidden>Sporen</button>
+          <button data-view="age" aria-pressed="false">Ouderdom</button>
+        </div></div>
+        <div class="screen"><canvas id="model" aria-label="Beeldmodel van de robot"></canvas><span class="stamp" id="then">—</span><strong id="waiting">Wachten op de eerste herkenning…</strong></div>
+        <div class="legend"><i></i><span id="meaning">NanoDet leest een vaste kopie van het beeldmodel.</span></div>
+      </article>
+    </section>
+    <section class="transport" aria-label="Bediening en voortgang">
+      <button id="play" disabled>Start</button>
+      <div class="rail">
+        <div class="rail-head"><span id="range">Laden…</span><span id="behind">—</span></div>
+        <div class="track"><canvas id="ticks" height="32" aria-hidden="true"></canvas>
+          <input type="range" id="seek" min="0" max="1" value="0" aria-label="Ga naar frame" disabled>
+        </div>
+      </div>
+      <button id="next" aria-label="Volgend frame" title="Volgend frame" disabled>▸│</button>
+    </section>
+    <section class="stats" aria-label="Metingen tot dit moment">
+      <div><label for="attention">Tijd tot aandacht</label><output id="attention">—</output><small>Voor het huidige beeld</small></div>
+      <div><label for="imports">Beeld ververst</label><output id="imports">—</output><small>Gemiddeld per frame</small></div>
+      <div><label for="done">Herkenningen klaar</label><output id="done">—</output><small id="work">Voltooide analyses</small></div>
+      <div><label for="pending">In de wachtrij</label><output id="pending">—</output><small id="loss">Opdrachten voor NanoDet</small></div>
+    </section>
+    <p id="notice" role="status"></p>
+    <details>
+      <summary>Hoe lees ik deze proef?</summary>
+      <div class="help">
+        <p><b>Links</b> worden alle pixels op hun oorspronkelijke resolutie vergeleken met het beeldmodel. Oranje markeert een afwijking. Sterker contrast krijgt een fellere kleur en betekent op zichzelf geen gevaar.</p>
+        <p><b>Rechts</b> zie je precies de modelsnapshot die NanoDet las. De kaders horen bij dat bronframe. Een stippellijn betekent dat de inhoud van de betreffende tegels inmiddels veranderde. Bij eigen video met <b>--motion</b> toont de extra tab <b>Sporen</b> schattingen op het huidige model. De nummering is tijdelijk. Een stippellijn is daar een voorspelling sinds de laatste meting. Met <b>--predict</b> zie je ook de geselecteerde modeltegels en de posities over 350 ms. Groen staat voor doorbewegen, geel voor afremmen en paars voor omkeren.</p>
+        <p><b>Beeldmodel</b> toont het actuele geheugen. Bij <b>Ouderdom</b> kleuren oudere tegels paars. De tijd tot aandacht loopt vanaf verwerking van een gedecodeerd beeld. De tijdlijn toont in oranje de camera en in groen de bron van de laatste afgeronde analyse.</p>
+        <p id="credit"></p>
+      </div>
+    </details>
+  </main>
+</body>
+</html>

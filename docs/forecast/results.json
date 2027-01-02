@@ -1,0 +1,2837 @@
+{
+  "kind": "forecast",
+  "schema": 1,
+  "seeds": [
+    7,
+    11,
+    23,
+    42,
+    91
+  ],
+  "tile_budget": 12,
+  "fps": 20,
+  "size": [
+    576,
+    324
+  ],
+  "video_repeats": 3,
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "opencv": "4.12.0",
+  "numpy": "2.2.6",
+  "ort": "1.22.1",
+  "model": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+  "synthetic": [
+    {
+      "scene": "bounce",
+      "seed": 7,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 31,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2685.549,
+          "detector_ms": 47.236,
+          "cpu_runs_ms": [
+            2685.549
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 7.99,
+          "clear": 51,
+          "accurate": 46
+        },
+        "matched": {
+          "calls": 31,
+          "probes": 984,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2380.3,
+          "detector_ms": 41.236,
+          "cpu_runs_ms": [
+            2380.3
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 7.99,
+          "clear": 51,
+          "accurate": 46
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 4,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2346.899,
+          "detector_ms": 33.784,
+          "cpu_runs_ms": [
+            2346.899
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": 68,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 7.1,
+          "clear": 51,
+          "accurate": 47
+        }
+      }
+    },
+    {
+      "scene": "pass",
+      "seed": 7,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 30,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2948.87,
+          "detector_ms": 43.698,
+          "cpu_runs_ms": [
+            2948.87
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 63,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 8.26,
+          "clear": 56,
+          "accurate": 51
+        },
+        "matched": {
+          "calls": 30,
+          "probes": 984,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2964.148,
+          "detector_ms": 49.252,
+          "cpu_runs_ms": [
+            2964.148
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 99,
+          "before": 36,
+          "after": 63,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 8.26,
+          "clear": 56,
+          "accurate": 51
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 3,
+          "surprises": [],
+          "cpu_ms": 3008.098,
+          "detector_ms": 30.549,
+          "cpu_runs_ms": [
+            3008.098
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 96,
+          "before": 34,
+          "after": 65,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 1.63,
+          "clear": 56,
+          "accurate": 53
+        }
+      }
+    },
+    {
+      "scene": "dual",
+      "seed": 7,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 35,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 3136.792,
+          "detector_ms": 64.127,
+          "cpu_runs_ms": [
+            3136.792
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 8.71,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 0
+        },
+        "matched": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2816.719,
+          "detector_ms": 62.087,
+          "cpu_runs_ms": [
+            2816.719
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 8.71,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 831
+        },
+        "adaptive": {
+          "calls": 29,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2404.885,
+          "detector_ms": 40.849,
+          "cpu_runs_ms": [
+            2404.885
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 35,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.47,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 843
+        },
+        "flat": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2419.808,
+          "detector_ms": 43.089,
+          "cpu_runs_ms": [
+            2419.808
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 8.71,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 607
+        }
+      }
+    },
+    {
+      "scene": "stop",
+      "seed": 7,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 25,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1780.07,
+          "detector_ms": 20.979,
+          "cpu_runs_ms": [
+            1780.07
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 33.38,
+          "clear": 20,
+          "accurate": 15
+        },
+        "matched": {
+          "calls": 25,
+          "probes": 648,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1521.643,
+          "detector_ms": 27.557,
+          "cpu_runs_ms": [
+            1521.643
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 33.39,
+          "clear": 20,
+          "accurate": 15
+        },
+        "adaptive": {
+          "calls": 20,
+          "probes": 624,
+          "denied": 9,
+          "surprises": [],
+          "cpu_ms": 1615.17,
+          "detector_ms": 16.971,
+          "cpu_runs_ms": [
+            1615.17
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 27,
+          "hidden_observed": 0,
+          "hidden_px": 40.96,
+          "clear": 20,
+          "accurate": 17
+        }
+      }
+    },
+    {
+      "scene": "approach",
+      "seed": 7,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 33,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2036.826,
+          "detector_ms": 39.5,
+          "cpu_runs_ms": [
+            2036.826
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "matched": {
+          "calls": 33,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1805.009,
+          "detector_ms": 36.884,
+          "cpu_runs_ms": [
+            1805.009
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "adaptive": {
+          "calls": 26,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [],
+          "cpu_ms": 2074.28,
+          "detector_ms": 39.373,
+          "cpu_runs_ms": [
+            2074.28
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 98,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        }
+      }
+    },
+    {
+      "scene": "empty",
+      "seed": 7,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1867.738,
+          "detector_ms": 17.733,
+          "cpu_runs_ms": [
+            1867.738
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "matched": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1626.429,
+          "detector_ms": 13.924,
+          "cpu_runs_ms": [
+            1626.429
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "adaptive": {
+          "calls": 14,
+          "probes": 0,
+          "denied": 19,
+          "surprises": [],
+          "cpu_ms": 1650.388,
+          "detector_ms": 14.637,
+          "cpu_runs_ms": [
+            1650.388
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        }
+      }
+    },
+    {
+      "scene": "bounce",
+      "seed": 11,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 31,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1878.489,
+          "detector_ms": 38.886,
+          "cpu_runs_ms": [
+            1878.489
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.6,
+          "clear": 51,
+          "accurate": 46
+        },
+        "matched": {
+          "calls": 31,
+          "probes": 984,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1611.089,
+          "detector_ms": 27.518,
+          "cpu_runs_ms": [
+            1611.089
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.6,
+          "clear": 51,
+          "accurate": 46
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 5,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1530.579,
+          "detector_ms": 22.6,
+          "cpu_runs_ms": [
+            1530.579
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": 68,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 6.0,
+          "clear": 51,
+          "accurate": 47
+        }
+      }
+    },
+    {
+      "scene": "pass",
+      "seed": 11,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 30,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2424.255,
+          "detector_ms": 39.516,
+          "cpu_runs_ms": [
+            2424.255
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 9.9,
+          "clear": 56,
+          "accurate": 50
+        },
+        "matched": {
+          "calls": 30,
+          "probes": 984,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1862.479,
+          "detector_ms": 29.516,
+          "cpu_runs_ms": [
+            1862.479
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 9.89,
+          "clear": 56,
+          "accurate": 50
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 3,
+          "surprises": [],
+          "cpu_ms": 2073.074,
+          "detector_ms": 25.651,
+          "cpu_runs_ms": [
+            2073.074
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": 65,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 0.71,
+          "clear": 56,
+          "accurate": 53
+        }
+      }
+    },
+    {
+      "scene": "dual",
+      "seed": 11,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 35,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2685.165,
+          "detector_ms": 42.611,
+          "cpu_runs_ms": [
+            2685.165
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.77,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 0
+        },
+        "matched": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2058.596,
+          "detector_ms": 57.208,
+          "cpu_runs_ms": [
+            2058.596
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.77,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 831
+        },
+        "adaptive": {
+          "calls": 29,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1972.772,
+          "detector_ms": 38.233,
+          "cpu_runs_ms": [
+            1972.772
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 35,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.32,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 845
+        },
+        "flat": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2760.305,
+          "detector_ms": 57.139,
+          "cpu_runs_ms": [
+            2760.305
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 96,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.77,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 605
+        }
+      }
+    },
+    {
+      "scene": "stop",
+      "seed": 11,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 25,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1972.97,
+          "detector_ms": 21.386,
+          "cpu_runs_ms": [
+            1972.97
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 30.57,
+          "clear": 20,
+          "accurate": 15
+        },
+        "matched": {
+          "calls": 25,
+          "probes": 648,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2001.599,
+          "detector_ms": 22.452,
+          "cpu_runs_ms": [
+            2001.599
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 98,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 30.57,
+          "clear": 20,
+          "accurate": 15
+        },
+        "adaptive": {
+          "calls": 20,
+          "probes": 624,
+          "denied": 9,
+          "surprises": [],
+          "cpu_ms": 1796.98,
+          "detector_ms": 18.294,
+          "cpu_runs_ms": [
+            1796.98
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 27,
+          "hidden_observed": 0,
+          "hidden_px": 39.06,
+          "clear": 20,
+          "accurate": 17
+        }
+      }
+    },
+    {
+      "scene": "approach",
+      "seed": 11,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 33,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1735.522,
+          "detector_ms": 34.121,
+          "cpu_runs_ms": [
+            1735.522
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "matched": {
+          "calls": 33,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1636.195,
+          "detector_ms": 36.946,
+          "cpu_runs_ms": [
+            1636.195
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "adaptive": {
+          "calls": 26,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [],
+          "cpu_ms": 1641.702,
+          "detector_ms": 27.983,
+          "cpu_runs_ms": [
+            1641.702
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        }
+      }
+    },
+    {
+      "scene": "empty",
+      "seed": 11,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1719.351,
+          "detector_ms": 15.145,
+          "cpu_runs_ms": [
+            1719.351
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "matched": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1523.658,
+          "detector_ms": 16.254,
+          "cpu_runs_ms": [
+            1523.658
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "adaptive": {
+          "calls": 14,
+          "probes": 0,
+          "denied": 19,
+          "surprises": [],
+          "cpu_ms": 1572.788,
+          "detector_ms": 19.054,
+          "cpu_runs_ms": [
+            1572.788
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        }
+      }
+    },
+    {
+      "scene": "bounce",
+      "seed": 23,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 31,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2268.206,
+          "detector_ms": 38.017,
+          "cpu_runs_ms": [
+            2268.206
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 6.52,
+          "clear": 49,
+          "accurate": 45
+        },
+        "matched": {
+          "calls": 31,
+          "probes": 982,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2191.243,
+          "detector_ms": 35.089,
+          "cpu_runs_ms": [
+            2191.243
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 6.52,
+          "clear": 49,
+          "accurate": 45
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 3,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1988.726,
+          "detector_ms": 28.343,
+          "cpu_runs_ms": [
+            1988.726
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": 68,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 6.68,
+          "clear": 49,
+          "accurate": 46
+        }
+      }
+    },
+    {
+      "scene": "pass",
+      "seed": 23,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 30,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1840.823,
+          "detector_ms": 30.192,
+          "cpu_runs_ms": [
+            1840.823
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 63,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 6.77,
+          "clear": 55,
+          "accurate": 51
+        },
+        "matched": {
+          "calls": 30,
+          "probes": 984,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1771.281,
+          "detector_ms": 30.967,
+          "cpu_runs_ms": [
+            1771.281
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 63,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 6.77,
+          "clear": 55,
+          "accurate": 51
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 3,
+          "surprises": [],
+          "cpu_ms": 1644.607,
+          "detector_ms": 22.024,
+          "cpu_runs_ms": [
+            1644.607
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": 65,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 1.1,
+          "clear": 55,
+          "accurate": 53
+        }
+      }
+    },
+    {
+      "scene": "dual",
+      "seed": 23,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 35,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2316.311,
+          "detector_ms": 54.256,
+          "cpu_runs_ms": [
+            2316.311
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 7.68,
+          "clear": 49,
+          "accurate": 49,
+          "near_tiles": 0
+        },
+        "matched": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2216.578,
+          "detector_ms": 41.422,
+          "cpu_runs_ms": [
+            2216.578
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 7.68,
+          "clear": 49,
+          "accurate": 49,
+          "near_tiles": 825
+        },
+        "adaptive": {
+          "calls": 29,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2348.4,
+          "detector_ms": 30.115,
+          "cpu_runs_ms": [
+            2348.4
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 99,
+          "before": 35,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.52,
+          "clear": 49,
+          "accurate": 49,
+          "near_tiles": 840
+        },
+        "flat": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2242.934,
+          "detector_ms": 46.313,
+          "cpu_runs_ms": [
+            2242.934
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 7.68,
+          "clear": 49,
+          "accurate": 49,
+          "near_tiles": 605
+        }
+      }
+    },
+    {
+      "scene": "stop",
+      "seed": 23,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 25,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1622.916,
+          "detector_ms": 21.768,
+          "cpu_runs_ms": [
+            1622.916
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 36.02,
+          "clear": 19,
+          "accurate": 15
+        },
+        "matched": {
+          "calls": 25,
+          "probes": 648,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1495.041,
+          "detector_ms": 22.003,
+          "cpu_runs_ms": [
+            1495.041
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 36.02,
+          "clear": 19,
+          "accurate": 15
+        },
+        "adaptive": {
+          "calls": 20,
+          "probes": 624,
+          "denied": 9,
+          "surprises": [],
+          "cpu_ms": 1560.251,
+          "detector_ms": 19.276,
+          "cpu_runs_ms": [
+            1560.251
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 27,
+          "hidden_observed": 0,
+          "hidden_px": 40.81,
+          "clear": 19,
+          "accurate": 17
+        }
+      }
+    },
+    {
+      "scene": "approach",
+      "seed": 23,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 33,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2105.03,
+          "detector_ms": 34.607,
+          "cpu_runs_ms": [
+            2105.03
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "matched": {
+          "calls": 33,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1767.289,
+          "detector_ms": 36.983,
+          "cpu_runs_ms": [
+            1767.289
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "adaptive": {
+          "calls": 26,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [],
+          "cpu_ms": 1810.04,
+          "detector_ms": 25.185,
+          "cpu_runs_ms": [
+            1810.04
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        }
+      }
+    },
+    {
+      "scene": "empty",
+      "seed": 23,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2159.076,
+          "detector_ms": 19.76,
+          "cpu_runs_ms": [
+            2159.076
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "matched": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1950.134,
+          "detector_ms": 16.831,
+          "cpu_runs_ms": [
+            1950.134
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "adaptive": {
+          "calls": 14,
+          "probes": 0,
+          "denied": 19,
+          "surprises": [],
+          "cpu_ms": 2043.803,
+          "detector_ms": 13.989,
+          "cpu_runs_ms": [
+            2043.803
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        }
+      }
+    },
+    {
+      "scene": "bounce",
+      "seed": 42,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 32,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 3234.099,
+          "detector_ms": 54.746,
+          "cpu_runs_ms": [
+            3234.099
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 8.57,
+          "clear": 52,
+          "accurate": 50
+        },
+        "matched": {
+          "calls": 32,
+          "probes": 1056,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2924.347,
+          "detector_ms": 52.143,
+          "cpu_runs_ms": [
+            2924.347
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 8.58,
+          "clear": 52,
+          "accurate": 50
+        },
+        "adaptive": {
+          "calls": 25,
+          "probes": 1056,
+          "denied": 2,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 2865.756,
+          "detector_ms": 28.463,
+          "cpu_runs_ms": [
+            2865.756
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 65,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 8.08,
+          "clear": 52,
+          "accurate": 51
+        }
+      }
+    },
+    {
+      "scene": "pass",
+      "seed": 42,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 32,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            61
+          ],
+          "cpu_ms": 2157.862,
+          "detector_ms": 30.862,
+          "cpu_runs_ms": [
+            2157.862
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 63,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 8.84,
+          "clear": 53,
+          "accurate": 51
+        },
+        "matched": {
+          "calls": 32,
+          "probes": 1056,
+          "denied": 0,
+          "surprises": [
+            61
+          ],
+          "cpu_ms": 1611.858,
+          "detector_ms": 30.579,
+          "cpu_runs_ms": [
+            1611.858
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 63,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 8.85,
+          "clear": 53,
+          "accurate": 51
+        },
+        "adaptive": {
+          "calls": 25,
+          "probes": 1056,
+          "denied": 2,
+          "surprises": [
+            61
+          ],
+          "cpu_ms": 1852.618,
+          "detector_ms": 26.641,
+          "cpu_runs_ms": [
+            1852.618
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 65,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 8.34,
+          "clear": 53,
+          "accurate": 52
+        }
+      }
+    },
+    {
+      "scene": "dual",
+      "seed": 42,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 36,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1638.61,
+          "detector_ms": 33.178,
+          "cpu_runs_ms": [
+            1638.61
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 35,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.34,
+          "clear": 52,
+          "accurate": 52,
+          "near_tiles": 0
+        },
+        "matched": {
+          "calls": 36,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1764.025,
+          "detector_ms": 43.066,
+          "cpu_runs_ms": [
+            1764.025
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 93,
+          "before": 35,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.34,
+          "clear": 52,
+          "accurate": 52,
+          "near_tiles": 826
+        },
+        "adaptive": {
+          "calls": 30,
+          "probes": 1200,
+          "denied": 10,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1825.852,
+          "detector_ms": 25.156,
+          "cpu_runs_ms": [
+            1825.852
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 89,
+          "before": 35,
+          "after": 65,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.81,
+          "clear": 52,
+          "accurate": 52,
+          "near_tiles": 857
+        },
+        "flat": {
+          "calls": 36,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1604.873,
+          "detector_ms": 31.191,
+          "cpu_runs_ms": [
+            1604.873
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 35,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.34,
+          "clear": 52,
+          "accurate": 52,
+          "near_tiles": 583
+        }
+      }
+    },
+    {
+      "scene": "stop",
+      "seed": 42,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 27,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            61
+          ],
+          "cpu_ms": 1946.918,
+          "detector_ms": 25.977,
+          "cpu_runs_ms": [
+            1946.918
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 32.34,
+          "clear": 20,
+          "accurate": 18
+        },
+        "matched": {
+          "calls": 27,
+          "probes": 720,
+          "denied": 0,
+          "surprises": [
+            61
+          ],
+          "cpu_ms": 1914.427,
+          "detector_ms": 28.69,
+          "cpu_runs_ms": [
+            1914.427
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 32.34,
+          "clear": 20,
+          "accurate": 18
+        },
+        "adaptive": {
+          "calls": 20,
+          "probes": 672,
+          "denied": 7,
+          "surprises": [
+            61
+          ],
+          "cpu_ms": 1960.865,
+          "detector_ms": 30.778,
+          "cpu_runs_ms": [
+            1960.865
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 100,
+          "before": 32,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 25,
+          "hidden_observed": 0,
+          "hidden_px": 30.57,
+          "clear": 20,
+          "accurate": 19
+        }
+      }
+    },
+    {
+      "scene": "approach",
+      "seed": 42,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 33,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2192.937,
+          "detector_ms": 39.205,
+          "cpu_runs_ms": [
+            2192.937
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "matched": {
+          "calls": 33,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2512.682,
+          "detector_ms": 55.31,
+          "cpu_runs_ms": [
+            2512.682
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 92,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "adaptive": {
+          "calls": 27,
+          "probes": 1200,
+          "denied": 9,
+          "surprises": [],
+          "cpu_ms": 2245.29,
+          "detector_ms": 33.553,
+          "cpu_runs_ms": [
+            2245.29
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 98,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        }
+      }
+    },
+    {
+      "scene": "empty",
+      "seed": 42,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1648.841,
+          "detector_ms": 14.607,
+          "cpu_runs_ms": [
+            1648.841
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "matched": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1553.857,
+          "detector_ms": 13.473,
+          "cpu_runs_ms": [
+            1553.857
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "adaptive": {
+          "calls": 14,
+          "probes": 0,
+          "denied": 19,
+          "surprises": [],
+          "cpu_ms": 1507.946,
+          "detector_ms": 12.339,
+          "cpu_runs_ms": [
+            1507.946
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        }
+      }
+    },
+    {
+      "scene": "bounce",
+      "seed": 91,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 31,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1654.006,
+          "detector_ms": 26.676,
+          "cpu_runs_ms": [
+            1654.006
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.59,
+          "clear": 51,
+          "accurate": 46
+        },
+        "matched": {
+          "calls": 31,
+          "probes": 984,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1690.887,
+          "detector_ms": 27.005,
+          "cpu_runs_ms": [
+            1690.887
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 98,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.59,
+          "clear": 51,
+          "accurate": 46
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 5,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 1527.61,
+          "detector_ms": 21.831,
+          "cpu_runs_ms": [
+            1527.61
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": 68,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 6.0,
+          "clear": 51,
+          "accurate": 47
+        }
+      }
+    },
+    {
+      "scene": "pass",
+      "seed": 91,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 30,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 3827.142,
+          "detector_ms": 42.105,
+          "cpu_runs_ms": [
+            3827.142
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 9.89,
+          "clear": 56,
+          "accurate": 50
+        },
+        "matched": {
+          "calls": 30,
+          "probes": 984,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 3575.544,
+          "detector_ms": 42.256,
+          "cpu_runs_ms": [
+            3575.544
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 9.89,
+          "clear": 56,
+          "accurate": 50
+        },
+        "adaptive": {
+          "calls": 24,
+          "probes": 984,
+          "denied": 3,
+          "surprises": [],
+          "cpu_ms": 3737.462,
+          "detector_ms": 51.91,
+          "cpu_runs_ms": [
+            3737.462
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": 65,
+          "same_id": true,
+          "hidden": 13,
+          "covered": 13,
+          "hidden_observed": 0,
+          "hidden_px": 0.7,
+          "clear": 56,
+          "accurate": 53
+        }
+      }
+    },
+    {
+      "scene": "dual",
+      "seed": 91,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 35,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 4283.295,
+          "detector_ms": 74.988,
+          "cpu_runs_ms": [
+            4283.295
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": false,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.78,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 0
+        },
+        "matched": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 4371.874,
+          "detector_ms": 107.599,
+          "cpu_runs_ms": [
+            4371.874
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 96,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.78,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 831
+        },
+        "adaptive": {
+          "calls": 29,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 3749.707,
+          "detector_ms": 48.654,
+          "cpu_runs_ms": [
+            3749.707
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 35,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 5.32,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 846
+        },
+        "flat": {
+          "calls": 35,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [
+            59
+          ],
+          "cpu_ms": 4253.688,
+          "detector_ms": 77.119,
+          "cpu_runs_ms": [
+            4253.688
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": 66,
+          "same_id": true,
+          "hidden": 14,
+          "covered": 14,
+          "hidden_observed": 0,
+          "hidden_px": 9.78,
+          "clear": 51,
+          "accurate": 51,
+          "near_tiles": 605
+        }
+      }
+    },
+    {
+      "scene": "stop",
+      "seed": 91,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 25,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2235.403,
+          "detector_ms": 37.654,
+          "cpu_runs_ms": [
+            2235.403
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 30.59,
+          "clear": 20,
+          "accurate": 15
+        },
+        "matched": {
+          "calls": 25,
+          "probes": 648,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 2208.983,
+          "detector_ms": 30.313,
+          "cpu_runs_ms": [
+            2208.983
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 36,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 29,
+          "hidden_observed": 0,
+          "hidden_px": 30.59,
+          "clear": 20,
+          "accurate": 15
+        },
+        "adaptive": {
+          "calls": 20,
+          "probes": 624,
+          "denied": 9,
+          "surprises": [],
+          "cpu_ms": 2026.893,
+          "detector_ms": 22.073,
+          "cpu_runs_ms": [
+            2026.893
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": 34,
+          "after": null,
+          "same_id": null,
+          "hidden": 57,
+          "covered": 27,
+          "hidden_observed": 0,
+          "hidden_px": 39.05,
+          "clear": 20,
+          "accurate": 17
+        }
+      }
+    },
+    {
+      "scene": "approach",
+      "seed": 91,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 33,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1891.606,
+          "detector_ms": 32.798,
+          "cpu_runs_ms": [
+            1891.606
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "matched": {
+          "calls": 33,
+          "probes": 1200,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1833.209,
+          "detector_ms": 30.741,
+          "cpu_runs_ms": [
+            1833.209
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        },
+        "adaptive": {
+          "calls": 26,
+          "probes": 1200,
+          "denied": 11,
+          "surprises": [],
+          "cpu_ms": 1674.975,
+          "detector_ms": 25.873,
+          "cpu_runs_ms": [
+            1674.975
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 101,
+          "accurate": 101
+        }
+      }
+    },
+    {
+      "scene": "empty",
+      "seed": 91,
+      "frames": 101,
+      "policies": {
+        "v04": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1807.492,
+          "detector_ms": 15.865,
+          "cpu_runs_ms": [
+            1807.492
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "matched": {
+          "calls": 17,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 1613.958,
+          "detector_ms": 13.276,
+          "cpu_runs_ms": [
+            1613.958
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        },
+        "adaptive": {
+          "calls": 14,
+          "probes": 0,
+          "denied": 19,
+          "surprises": [],
+          "cpu_ms": 1365.732,
+          "detector_ms": 12.209,
+          "cpu_runs_ms": [
+            1365.732
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 101,
+          "before": null,
+          "after": null,
+          "same_id": null,
+          "hidden": 0,
+          "covered": 0,
+          "hidden_observed": 0,
+          "hidden_px": null,
+          "clear": 0,
+          "accurate": 0
+        }
+      }
+    }
+  ],
+  "clips": [
+    {
+      "video": "vtest.avi",
+      "digest": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+      "frames": 96,
+      "events": 7,
+      "policies": {
+        "v04": {
+          "calls": 50,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 4248.13,
+          "detector_ms": 2414.785,
+          "cpu_runs_ms": [
+            4248.13,
+            4143.027,
+            4524.388
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 96,
+          "first_source": {
+            "left": 0,
+            "centre": 0,
+            "right": 0,
+            "bag": 12,
+            "companion": 18,
+            "jeans": 41,
+            "distant": 83
+          },
+          "hits": 7,
+          "hits_within_cpu": 7,
+          "requested": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34,
+            36,
+            37,
+            39,
+            41,
+            43,
+            45,
+            47,
+            49,
+            51,
+            53,
+            55,
+            57,
+            59,
+            61,
+            63,
+            65,
+            67,
+            69,
+            71,
+            73,
+            75,
+            77,
+            79,
+            81,
+            83,
+            85,
+            87,
+            89,
+            91,
+            93,
+            95
+          ]
+        },
+        "matched": {
+          "calls": 50,
+          "probes": 1140,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 4407.902,
+          "detector_ms": 2398.642,
+          "cpu_runs_ms": [
+            4407.902,
+            4263.466,
+            4655.183
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 93,
+          "first_source": {
+            "left": 0,
+            "centre": 0,
+            "right": 0,
+            "bag": 12,
+            "companion": 18,
+            "jeans": 41,
+            "distant": 83
+          },
+          "hits": 7,
+          "hits_within_cpu": 7,
+          "requested": [
+            0,
+            1,
+            3,
+            5,
+            7,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34,
+            36,
+            37,
+            39,
+            41,
+            43,
+            45,
+            47,
+            49,
+            51,
+            53,
+            55,
+            57,
+            59,
+            61,
+            63,
+            65,
+            67,
+            69,
+            71,
+            73,
+            75,
+            77,
+            79,
+            81,
+            83,
+            85,
+            87,
+            89,
+            91,
+            93,
+            95
+          ]
+        },
+        "adaptive": {
+          "calls": 42,
+          "probes": 1140,
+          "denied": 16,
+          "surprises": [],
+          "cpu_ms": 3957.621,
+          "detector_ms": 1980.362,
+          "cpu_runs_ms": [
+            3957.621,
+            3905.952,
+            4265.322
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 96,
+          "first_source": {
+            "left": 0,
+            "centre": 0,
+            "right": 0,
+            "bag": 12,
+            "companion": 19,
+            "jeans": 43,
+            "distant": 83
+          },
+          "hits": 7,
+          "hits_within_cpu": 7,
+          "requested": [
+            0,
+            1,
+            3,
+            5,
+            8,
+            10,
+            12,
+            15,
+            17,
+            19,
+            22,
+            24,
+            26,
+            29,
+            31,
+            33,
+            36,
+            38,
+            40,
+            43,
+            45,
+            47,
+            50,
+            52,
+            54,
+            57,
+            59,
+            61,
+            64,
+            66,
+            69,
+            71,
+            73,
+            76,
+            78,
+            80,
+            83,
+            85,
+            87,
+            90,
+            92,
+            94
+          ]
+        }
+      }
+    },
+    {
+      "video": "bikes.mp4",
+      "digest": "91028f9d6c72cc8137d8bd05678bdfcf5ab7c8fd9d7b77de70ce7a3ade257bb5",
+      "frames": 160,
+      "events": 3,
+      "policies": {
+        "v04": {
+          "calls": 33,
+          "probes": 0,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 3918.708,
+          "detector_ms": 1605.513,
+          "cpu_runs_ms": [
+            3918.708,
+            3340.305,
+            4196.335
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 160,
+          "first_source": {
+            "cyclist": 109,
+            "bicycle": 109,
+            "parked-bike": 145
+          },
+          "hits": 3,
+          "hits_within_cpu": 3,
+          "requested": [
+            0,
+            1,
+            9,
+            12,
+            20,
+            28,
+            30,
+            38,
+            42,
+            46,
+            53,
+            57,
+            61,
+            65,
+            67,
+            70,
+            73,
+            76,
+            84,
+            90,
+            94,
+            96,
+            97,
+            101,
+            109,
+            117,
+            125,
+            129,
+            137,
+            145,
+            149,
+            153,
+            157
+          ]
+        },
+        "matched": {
+          "calls": 33,
+          "probes": 1440,
+          "denied": 0,
+          "surprises": [],
+          "cpu_ms": 4016.838,
+          "detector_ms": 1681.62,
+          "cpu_runs_ms": [
+            4016.838,
+            3218.139,
+            4060.18
+          ],
+          "within_cpu": false,
+          "frames_within_cpu": 156,
+          "first_source": {
+            "cyclist": 109,
+            "bicycle": 109,
+            "parked-bike": 145
+          },
+          "hits": 3,
+          "hits_within_cpu": 3,
+          "requested": [
+            0,
+            1,
+            9,
+            12,
+            20,
+            28,
+            30,
+            38,
+            42,
+            46,
+            53,
+            57,
+            61,
+            65,
+            67,
+            70,
+            73,
+            76,
+            84,
+            90,
+            94,
+            96,
+            97,
+            101,
+            109,
+            117,
+            125,
+            129,
+            137,
+            145,
+            149,
+            153,
+            157
+          ]
+        },
+        "adaptive": {
+          "calls": 27,
+          "probes": 1484,
+          "denied": 30,
+          "surprises": [],
+          "cpu_ms": 3639.031,
+          "detector_ms": 1261.096,
+          "cpu_runs_ms": [
+            3639.031,
+            3093.42,
+            3648.369
+          ],
+          "within_cpu": true,
+          "frames_within_cpu": 160,
+          "first_source": {
+            "cyclist": 106,
+            "bicycle": 114,
+            "parked-bike": null
+          },
+          "hits": 2,
+          "hits_within_cpu": 2,
+          "requested": [
+            0,
+            1,
+            9,
+            17,
+            22,
+            27,
+            35,
+            38,
+            44,
+            50,
+            55,
+            62,
+            68,
+            74,
+            82,
+            86,
+            92,
+            98,
+            106,
+            114,
+            122,
+            129,
+            137,
+            140,
+            144,
+            150,
+            156
+          ]
+        }
+      }
+    }
+  ]
+}

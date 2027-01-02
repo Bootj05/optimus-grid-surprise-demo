@@ -1,0 +1,48 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install optional video validation tools
+        if: matrix.python == '3.12'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg verilator yosys
+          ffmpeg -version
+          ffprobe -version
+          verilator --lint-only -Wall hardware/grid_frontend.sv
+          yosys -q -p "read_verilog -sv hardware/grid_frontend.sv; synth -top grid_frontend; check -assert"
+          python -m pip install -r requirements-vision.txt playwright
+          python demo.py vision-setup --sample
+      - name: Run regression and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Check CLI entry point
+        run: python demo.py --help
+      - name: Check UI syntax and DOM/API contract
+        if: matrix.python == '3.12'
+        run: |
+          node --check web/app.js
+          node --check web/watch.js
+          node --check web/motion.js
+          node --check web/forecast.js
+          node tests/web_smoke.cjs
+      - name: Test Chromium playback and the offline export
+        if: matrix.python == '3.12'
+        run: python -m tests.browser_check --browser /usr/bin/google-chrome

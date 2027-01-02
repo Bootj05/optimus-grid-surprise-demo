@@ -1,0 +1,12 @@
+{
+  "sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+  "events": [
+    {"id":"left","label":"person","start":0,"end":6,"box":[0.30,0.35,0.42,0.55]},
+    {"id":"centre","label":"person","start":0,"end":6,"box":[0.59,0.23,0.71,0.40]},
+    {"id":"right","label":"person","start":0,"end":6,"box":[0.73,0.40,0.92,0.60]},
+    {"id":"bag","label":"person","start":12,"end":18,"box":[0.913,0.53,1.0,0.69]},
+    {"id":"companion","label":"person","start":17,"end":19,"box":[0.967,0.49,1.0,0.62]},
+    {"id":"jeans","label":"person","start":40,"end":47,"box":[0.91,0.55,1.0,0.72]},
+    {"id":"distant","label":"person","start":76,"end":90,"box":[0.30,0.02,0.401,0.16]}
+  ]
+}

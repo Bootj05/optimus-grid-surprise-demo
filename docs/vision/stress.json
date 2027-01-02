@@ -1,0 +1,1258 @@
+{
+  "type": "summary",
+  "frames": 96,
+  "delay_ms": 500,
+  "native": true,
+  "elapsed_ms": 10183.51,
+  "estimated_timestamps": 0,
+  "requested": 31,
+  "busy_frames": 95,
+  "stats": {
+    "requested": 31,
+    "completed": 18,
+    "failed": 0,
+    "coalesced": 13,
+    "overflow": 0,
+    "overwritten_results": 0,
+    "peak_pending": 2,
+    "pending": 0,
+    "busy": false
+  },
+  "history": [
+    {
+      "source": 0,
+      "pts": 0.0,
+      "seen_at": 6,
+      "reason": "bootstrap",
+      "error": null,
+      "queue_ms": 24.24,
+      "latency_ms": 572.69,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.737,
+          "box": [
+            501,
+            155,
+            530,
+            233
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7254,
+          "box": [
+            646,
+            239,
+            684,
+            322
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7245,
+          "box": [
+            252,
+            217,
+            282,
+            311
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5266,
+          "box": [
+            650,
+            43,
+            726,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "source": 1,
+      "pts": 100.0,
+      "seen_at": 12,
+      "reason": "onset",
+      "error": null,
+      "queue_ms": 472.95,
+      "latency_ms": 1023.47,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7644,
+          "box": [
+            257,
+            217,
+            297,
+            307
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7608,
+          "box": [
+            637,
+            242,
+            683,
+            324
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7302,
+          "box": [
+            498,
+            155,
+            531,
+            235
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5277,
+          "box": [
+            650,
+            43,
+            726,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 9,
+      "pts": 900.0,
+      "seen_at": 17,
+      "reason": "onset",
+      "error": null,
+      "queue_ms": 223.53,
+      "latency_ms": 780.57,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7457,
+          "box": [
+            553,
+            239,
+            601,
+            324
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7166,
+          "box": [
+            307,
+            213,
+            339,
+            295
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7006,
+          "box": [
+            472,
+            165,
+            504,
+            243
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5331,
+          "box": [
+            649,
+            43,
+            726,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 10,
+      "pts": 1000.0,
+      "seen_at": 23,
+      "reason": "onset",
+      "error": null,
+      "queue_ms": 680.5,
+      "latency_ms": 1254.1,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7537,
+          "box": [
+            315,
+            206,
+            353,
+            292
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7306,
+          "box": [
+            466,
+            167,
+            501,
+            245
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.695,
+          "box": [
+            547,
+            236,
+            578,
+            325
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5308,
+          "box": [
+            649,
+            43,
+            727,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 19,
+      "pts": 1900.0,
+      "seen_at": 29,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 354.24,
+      "latency_ms": 924.39,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7664,
+          "box": [
+            358,
+            194,
+            390,
+            275
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7382,
+          "box": [
+            695,
+            276,
+            739,
+            382
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7363,
+          "box": [
+            457,
+            233,
+            488,
+            319
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6121,
+          "box": [
+            732,
+            274,
+            767,
+            384
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5252,
+          "box": [
+            649,
+            43,
+            725,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 27,
+      "pts": 2700.0,
+      "seen_at": 34,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 124.34,
+      "latency_ms": 684.31,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.6731,
+          "box": [
+            649,
+            259,
+            687,
+            360
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6698,
+          "box": [
+            681,
+            261,
+            719,
+            359
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5714,
+          "box": [
+            373,
+            176,
+            412,
+            271
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5039,
+          "box": [
+            649,
+            43,
+            724,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "source": 33,
+      "pts": 3300.0,
+      "seen_at": 40,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 84.07,
+      "latency_ms": 660.33,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7262,
+          "box": [
+            610,
+            247,
+            648,
+            342
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.697,
+          "box": [
+            641,
+            245,
+            674,
+            337
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6045,
+          "box": [
+            377,
+            178,
+            413,
+            263
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5048,
+          "box": [
+            407,
+            178,
+            438,
+            292
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5031,
+          "box": [
+            643,
+            41,
+            732,
+            99
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 37,
+      "pts": 3700.0,
+      "seen_at": 46,
+      "reason": "onset",
+      "error": null,
+      "queue_ms": 260.48,
+      "latency_ms": 831.69,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.6814,
+          "box": [
+            591,
+            239,
+            625,
+            334
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6692,
+          "box": [
+            617,
+            239,
+            653,
+            334
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5205,
+          "box": [
+            374,
+            181,
+            408,
+            260
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 39,
+      "pts": 3900.0,
+      "seen_at": 51,
+      "reason": "onset",
+      "error": null,
+      "queue_ms": 631.91,
+      "latency_ms": 1176.28,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7302,
+          "box": [
+            572,
+            235,
+            609,
+            328
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6812,
+          "box": [
+            603,
+            235,
+            638,
+            329
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5444,
+          "box": [
+            373,
+            179,
+            399,
+            256
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5288,
+          "box": [
+            415,
+            190,
+            457,
+            269
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5079,
+          "box": [
+            649,
+            43,
+            725,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 50,
+      "pts": 5000.0,
+      "seen_at": 57,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 76.31,
+      "latency_ms": 634.64,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.8227,
+          "box": [
+            670,
+            258,
+            713,
+            367
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7586,
+          "box": [
+            552,
+            214,
+            583,
+            304
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7349,
+          "box": [
+            503,
+            215,
+            540,
+            307
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7263,
+          "box": [
+            370,
+            181,
+            397,
+            256
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 56,
+      "pts": 5600.0,
+      "seen_at": 62,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 34.67,
+      "latency_ms": 587.75,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7989,
+          "box": [
+            640,
+            245,
+            671,
+            352
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7818,
+          "box": [
+            480,
+            206,
+            516,
+            296
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7786,
+          "box": [
+            525,
+            209,
+            555,
+            291
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6323,
+          "box": [
+            374,
+            179,
+            397,
+            258
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5204,
+          "box": [
+            397,
+            173,
+            418,
+            252
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5017,
+          "box": [
+            650,
+            43,
+            725,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 60,
+      "pts": 6000.0,
+      "seen_at": 68,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 187.77,
+      "latency_ms": 774.7,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.8364,
+          "box": [
+            613,
+            234,
+            651,
+            340
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7908,
+          "box": [
+            502,
+            206,
+            532,
+            283
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7613,
+          "box": [
+            466,
+            204,
+            502,
+            291
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5925,
+          "box": [
+            364,
+            173,
+            387,
+            235
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.5267,
+          "box": [
+            393,
+            177,
+            417,
+            259
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 66,
+      "pts": 6600.0,
+      "seen_at": 74,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 174.7,
+      "latency_ms": 712.9,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.8001,
+          "box": [
+            599,
+            219,
+            631,
+            320
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7819,
+          "box": [
+            451,
+            195,
+            485,
+            279
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7599,
+          "box": [
+            318,
+            169,
+            348,
+            236
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7535,
+          "box": [
+            489,
+            197,
+            517,
+            275
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.679,
+          "box": [
+            370,
+            183,
+            398,
+            260
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5086,
+          "box": [
+            643,
+            41,
+            731,
+            99
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 73,
+      "pts": 7300.0,
+      "seen_at": 79,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 12.85,
+      "latency_ms": 564.0,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7985,
+          "box": [
+            579,
+            204,
+            612,
+            302
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.758,
+          "box": [
+            273,
+            172,
+            303,
+            235
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7568,
+          "box": [
+            441,
+            189,
+            471,
+            267
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7354,
+          "box": [
+            478,
+            191,
+            503,
+            265
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7017,
+          "box": [
+            369,
+            182,
+            395,
+            260
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5102,
+          "box": [
+            650,
+            43,
+            724,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "source": 76,
+      "pts": 7600.0,
+      "seen_at": 85,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 260.6,
+      "latency_ms": 830.93,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.8168,
+          "box": [
+            575,
+            196,
+            607,
+            294
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7546,
+          "box": [
+            260,
+            172,
+            290,
+            239
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7362,
+          "box": [
+            369,
+            185,
+            395,
+            259
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6935,
+          "box": [
+            478,
+            186,
+            505,
+            258
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6577,
+          "box": [
+            440,
+            182,
+            466,
+            260
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5022,
+          "box": [
+            643,
+            41,
+            731,
+            99
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "source": 83,
+      "pts": 8300.0,
+      "seen_at": 90,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 134.45,
+      "latency_ms": 682.74,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7805,
+          "box": [
+            564,
+            182,
+            594,
+            272
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7637,
+          "box": [
+            264,
+            177,
+            295,
+            251
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6905,
+          "box": [
+            448,
+            168,
+            476,
+            245
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6798,
+          "box": [
+            478,
+            171,
+            505,
+            245
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6447,
+          "box": [
+            374,
+            179,
+            395,
+            260
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.59,
+          "box": [
+            266,
+            53,
+            281,
+            86
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5064,
+          "box": [
+            650,
+            43,
+            724,
+            98
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "source": 89,
+      "pts": 8900.0,
+      "seen_at": 95,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 82.69,
+      "latency_ms": 641.66,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7539,
+          "box": [
+            567,
+            175,
+            596,
+            259
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7515,
+          "box": [
+            462,
+            160,
+            486,
+            235
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7228,
+          "box": [
+            287,
+            187,
+            315,
+            258
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7224,
+          "box": [
+            487,
+            163,
+            514,
+            235
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6753,
+          "box": [
+            250,
+            56,
+            265,
+            91
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6523,
+          "box": [
+            374,
+            184,
+            404,
+            257
+          ]
+        },
+        {
+          "label": "truck",
+          "confidence": 0.5056,
+          "box": [
+            650,
+            43,
+            725,
+            99
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "source": 92,
+      "pts": 9200.0,
+      "seen_at": 95,
+      "reason": "change",
+      "error": null,
+      "queue_ms": 341.66,
+      "latency_ms": 948.96,
+      "boxes": [
+        {
+          "label": "person",
+          "confidence": 0.7816,
+          "box": [
+            495,
+            161,
+            523,
+            231
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7758,
+          "box": [
+            570,
+            166,
+            605,
+            251
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7541,
+          "box": [
+            299,
+            191,
+            331,
+            263
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.7147,
+          "box": [
+            467,
+            157,
+            495,
+            227
+          ]
+        },
+        {
+          "label": "person",
+          "confidence": 0.6441,
+          "box": [
+            378,
+            179,
+            413,
+            258
+          ]
+        }
+      ],
+      "current_on_receipt": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "attention_p99_ms": 37.768,
+  "attention_max_ms": 37.768,
+  "model_p99_ms": 46.727,
+  "schedule_lag_p99_ms": 18.282,
+  "recognition_p99_ms": 1254.101,
+  "import_pct": 23.16,
+  "sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+  "video": "vtest.avi",
+  "model_sha256": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+  "high_contrast_frames": 95,
+  "onsets": 5
+}
