@@ -12,6 +12,7 @@ import numpy as np
 
 from .grid import VideoGrid
 from .source import frames
+from .tracks import TrackMemory
 from .worker import Job, Recognizer
 
 
@@ -31,9 +32,14 @@ def preview(frame, width=512):
     return b64encode(data).decode("ascii")
 
 
-def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, stop=None, native=False, preview_width=512):
+def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, stop=None, native=False,
+           preview_width=512, motion=False, feedback=False):
     """Emit telemetry. A slow network reader must consume via the lossy display channel."""
-    grid = VideoGrid(native=native)
+    motion = motion or feedback
+    grid = VideoGrid(native=native, motion=motion)
+    memory = TrackMemory() if motion else None
+    warps = uncertain = exposed = corrections = 0
+    surprises = []
     worker = Recognizer(detect, delay_ms)
     times, model_times, lag, latencies = [], [], [], []
     calls, estimated, selected, strong, onsets, busy_frames = 0, 0, 0, 0, 0, 0
@@ -43,7 +49,8 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
     def publish(signal):
         nonlocal signal_ms
         signal_ms = (perf_counter() - received) * 1000
-        if signal_sink is not None and signal.changed.any():
+        if signal_sink is not None and (signal.changed.any() or (
+                signal.revealed is not None and signal.revealed.any())):
             signal_sink(frame.index, frame.pts_ms, signal)
 
     def collect():
@@ -52,8 +59,11 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
         for result in results:
             snap = result.job.snapshot
             elapsed = (result.finished - result.job.received) * 1000
+            accepted = False
             if result.error is None:
                 latencies.append(elapsed)
+                if memory is not None:
+                    accepted = memory.observe(snap, result.detections)
             history.append({
                 "source": snap.index, "pts": round(snap.pts_ms, 2), "seen_at": grid.index,
                 "reason": result.job.reason, "error": result.error,
@@ -62,6 +72,8 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
                 "boxes": [asdict(d) for d in result.detections],
                 "current_on_receipt": [grid.current(snap, d.box) for d in result.detections],
             })
+            if memory is not None:
+                history[-1].update(tracked=accepted, tracks=memory.view())
             recent = result
             if previews:
                 result_image = preview(snap.image(), preview_width)
@@ -74,11 +86,23 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
             if stop is not None and stop.is_set():
                 return
             received = perf_counter()
-            update = grid.step(frame.image, frame.pts_ms, publish)
+            if memory is not None:
+                update = memory.step(grid, frame.image, frame.pts_ms, publish, feedback=feedback)
+            else:
+                update = grid.step(frame.image, frame.pts_ms, publish)
             ready_ms = (perf_counter() - received) * 1000
             if update.snapshot is not None:
                 worker.submit(Job(update.snapshot, update.reason, received))
                 calls += 1
+            if memory is not None:
+                if update.signal.unexpected:
+                    surprises.append(grid.index)
+                if update.motion:
+                    warps += int(update.motion.moved)
+                    uncertain += int(update.motion.status == "uncertain")
+                    corrections += int(bool(update.motion.offset))
+                if update.signal.revealed is not None:
+                    exposed += int(update.signal.revealed.sum())
             stats = collect()
             times.append(signal_ms)
             model_times.append(ready_ms)
@@ -101,6 +125,10 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
                 "type": "frame", "index": grid.index, "pts": round(frame.pts_ms, 2),
                 "size": [w, h], "tile": grid.tile, "camera": preview(frame.image, preview_width),
                 "model": preview(grid.image, preview_width), "last": last,
+                "motion": update.motion.report(w, h) if update.motion else None,
+                "tracks": memory.view() if memory is not None else [],
+                "revealed": np.flatnonzero(update.signal.revealed).tolist() if update.signal.revealed is not None else [],
+                "surprise": update.signal.unexpected,
                 "hot": np.flatnonzero(update.signal.changed).tolist(),
                 "strong": np.flatnonzero(update.signal.strong).tolist(),
                 "age": np.rint(age).astype(int).ravel().tolist(),
@@ -114,6 +142,9 @@ def stream(path, limit, detect, delay_ms=0, signal_sink=None, previews=False, st
         count = grid.index + 1
         yield {
             "type": "summary", "frames": count, "delay_ms": delay_ms, "native": native,
+            "motion": dict(feedback=feedback, surprises=surprises, warps=warps, uncertain=uncertain, exposure_corrections=corrections,
+                           revealed_tiles=exposed, created=memory.created, discarded=memory.discarded)
+                      if memory is not None else None,
             "elapsed_ms": round((perf_counter() - started) * 1000, 2),
             "estimated_timestamps": estimated, "requested": calls, "high_contrast_frames": strong, "onsets": onsets,
             "busy_frames": busy_frames, "stats": stats, "history": history,

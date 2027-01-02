@@ -52,14 +52,14 @@ class Recognizer:
             if self._closing:
                 raise RuntimeError("recognizer is closing")
             self._stats["requested"] += 1
-            if job.reason in ("onset", "bootstrap"):
+            if job.reason in ("onset", "bootstrap", "surprise"):
                 if len(self._protected) == self.capacity:
                     self._stats["overflow"] += 1
                     return False
                 self._protected.append(job)
             if self._latest is not None:
                 self._stats["coalesced"] += 1
-            self._latest = job if job.reason not in ("onset", "bootstrap") else None
+            self._latest = job if job.reason not in ("onset", "bootstrap", "surprise") else None
             self._stats["peak_pending"] = max(self._stats["peak_pending"], self._pending())
             self._wake.notify()
             return True

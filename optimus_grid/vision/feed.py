@@ -9,11 +9,13 @@ from .stream import stream
 
 
 class Feed:
-    def __init__(self, path, limit, detector, native=False):
+    def __init__(self, path, limit, detector, native=False, motion=False, feedback=False):
         self.path = path
         self.limit = limit
         self.detector = detector
         self.native = native
+        self.motion = motion or feedback
+        self.feedback = feedback
         if native:
             from .native import kernel
             kernel()
@@ -40,7 +42,8 @@ class Feed:
 
             try:
                 for packet in stream(self.path, self.limit, self.detector, delay_ms,
-                                     previews=True, stop=stop, native=self.native):
+                                     previews=True, stop=stop, native=self.native, motion=self.motion,
+                                     feedback=self.feedback):
                     send(packet)
             except Exception as exc:
                 send(dict(type="error", error=str(exc)))

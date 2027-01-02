@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Optimus Grid · Bewegingslab</title>
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/watch.css">
+  <link rel="stylesheet" href="/motion.css">
+  <script defer src="/motion.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M2 2h12v12H2zM18 2h12v12H18zM2 18h12v12H2z"/><path fill="#f3b35e" d="m24 16 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></svg>OPTIMUS <i>/</i> GRID <b>0.4</b></div>
+    <nav><a href="/watch" class="local">Videolab</a><a href="/" class="local">Raster</a><a href="https://github.com/Bootj05/optimus-grid-surprise-demo/pull/1" target="_blank" rel="noopener noreferrer">GitHub <svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11 11 1 M2 1H11V10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></nav>
+  </header>
+  <main>
+    <div class="intro">
+      <div><p class="kicker" id="source">BEWEGINGSLAB　/　3D-SIMULATIE</p>
+        <h1 id="title">Waar blijft de bal?</h1>
+        <p class="lead" id="lead">De camera draait. De bal verdwijnt achter een kist. Waar komt hij terug?</p>
+      </div>
+      <div class="toggle scenes" role="group" aria-label="Kies een proef">
+        <button data-scene="pass" aria-pressed="true">Rechtdoor</button>
+        <button data-scene="bounce" aria-pressed="false">Terugkaatsing</button>
+        <button data-scene="approach" aria-pressed="false">Nadering</button>
+        <button data-scene="empty" aria-pressed="false">Lege hal</button>
+      </div>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <section class="layout">
+      <article class="primary">
+        <div class="panel-head"><h2><i class="led"></i>Robotcamera</h2>
+          <div class="tabs" role="group" aria-label="Rasterlaag">
+            <button data-grid="hot" aria-pressed="true">Gecorrigeerd</button>
+            <button data-grid="raw" aria-pressed="false">Ruw</button>
+            <button data-grid="none" aria-pressed="false">Uit</button>
+          </div>
+        </div>
+        <div class="screen"><canvas id="camera" width="1152" height="648" aria-label="Camerabeeld met raster en objectsporen"></canvas>
+          <span id="stamp" class="stamp">Laden…</span><span id="motion" class="stamp"></span>
+        </div>
+        <div class="legend">
+          <span><i class="ring"></i>Schatting</span><span><i class="hold"></i>Vasthouden</span>
+          <span id="truth-key"><i class="true"></i>Werkelijk</span>
+          <span id="tiles"></span>
+        </div>
+      </article>
+      <article class="check">
+        <div class="panel-head"><h2>Controlecamera</h2><button class="layer" aria-pressed="true" id="truth">Zichtbaar</button></div>
+        <div class="screen">
+          <canvas id="above" width="640" height="360" aria-label="Onafhankelijk bovenaanzicht"></canvas>
+          <span class="stamp">BOVENAANZICHT</span><div id="blind" hidden>Controle verborgen</div>
+        </div>
+        <div class="score">
+          <div class="rail-head"><strong id="metric">Positiefout</strong><span id="visibility"></span></div>
+          <div class="measure"><span id="a">Voorspellen</span><div><i id="barA"></i></div><b id="scoreA">—</b></div>
+          <div class="measure ref"><span id="b">Vasthouden</span><div><i id="barB"></i></div><b id="scoreB">—</b></div>
+          <p id="note">De tracker ontvangt alleen de beelden van de robotcamera.</p>
+        </div>
+      </article>
+    </section>
+    <section class="transport" aria-label="Afspelen">
+      <div class="playback">
+        <button id="prev" title="Vorig frame" aria-label="Vorig frame">‹</button>
+        <button id="play" disabled>Afspelen</button>
+        <button id="next" title="Volgend frame" aria-label="Volgend frame">›</button>
+      </div>
+      <div class="rail">
+        <div class="rail-head"><span id="range">Laden…</span><span id="behind"></span></div>
+        <div class="track"><canvas id="ticks" width="1500" height="60" aria-hidden="true"></canvas>
+          <input type="range" id="seek" min="0" max="100" value="0" aria-label="Frame" disabled>
+        </div>
+      </div>
+      <select id="speed" aria-label="Snelheid"><option value=".25">0,25×</option><option value=".5" selected>0,5×</option><option value="1">1×</option><option value="2">2×</option></select>
+    </section>
+    <section class="shortcuts" aria-label="Spring naar moment"><span>Ga naar</span><div id="jumps"></div></section>
+    <details>
+      <summary>Hoe werkt deze proef?</summary>
+      <div class="help">
+        <p><b>Volledige invoer.</b> Alle pixels gaan door het raster. Ruw vergelijkt direct met het vorige beeldmodel. Gecorrigeerd schat camerabeweging en licht. Oranje tegels wijzen op afwijkingen, blauwe op nieuw zichtbare randen. Bij een bevestiging staat de groene cirkel om de meting. Het wisselen van raster verandert alleen de weergave.</p>
+        <p><b>Voorspelling.</b> Een kleur- en vormdetector leest alleen vaste modelkopieën. De tracker schat de snelheid in het beeld. De gestippelde cirkel groeit met de leeftijd van de laatste meting. Het paarse kruis houdt de laatst gemeten positie vast, gecorrigeerd voor de draaiende camera.</p>
+        <p><b>Controle.</b> De tweede camera kijkt van boven. De werkelijke positie komt uit de simulator. Beide blijven buiten de tracker. Een witte stip markeert de werkelijke positie van het middelpunt op de robotcamera. Bij een terugkaatsing kan een oud spoor nog kort naast een nieuw spoor bestaan.</p>
+        <p><b>Tijdlijn.</b> Oranje toont ruwe rasteractiviteit en groen de resterende activiteit na correctie. De paarse band markeert volledige afdekking. Roze markeert een groep afwijkende tegels buiten de voorspelling. Dat signaal kan al vóór een nieuwe herkenning verschijnen. De tijden komen uit de simulatie. De opgenomen proef gebruikt geen neurale herkenning, die is afzonderlijk getest met echte video's.</p>
+      </div>
+    </details>
+  </main>
+</body>
+</html>

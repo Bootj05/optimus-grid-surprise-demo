@@ -125,7 +125,7 @@ def main(argv: list[str] | None = None) -> int:
     arguments = list(sys.argv[1:] if argv is None else argv)
     args = parser.parse_args(arguments if arguments else ["compare"])
     try:
-        if args.command in ("watch", "vision-setup", "stress", "vision-bench"):
+        if args.command in ("watch", "vision-setup", "stress", "vision-bench", "motion-lab"):
             from .vision.commands import execute
             execute(args)
             return 0

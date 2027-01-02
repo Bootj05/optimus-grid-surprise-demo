@@ -49,8 +49,30 @@
       row.age.forEach((value,i) => block(i, value < 1 ? "#32edbc38" : "rgba(120,51,238,"+Math.min(0.82,value/1350)+")"));
     }
     if (layer === "camera" && overlay) {
+      (row.revealed || []).forEach(i => block(i,"#72bcff44","#72bcff99"));
       const high = new Set(row.strong);
       row.hot.forEach(i => block(i,high.has(i)?"#ff8f2f47":"#ffba531f",high.has(i)?"#ffb566":"#ffc67691"));
+      (row.surprise || []).forEach(i => block(i,"#ff38697a","#ffccde"));
+    }
+    if (layer === "tracks") {
+      const px = w/525;
+      for (const t of row.tracks) {
+        const [cx,cy] = t.center, [bw,bh] = t.size;
+        if (cx<0 || cy<0 || cx>=w || cy>=h) continue;
+        ctx.strokeStyle = ctx.fillStyle = t.age_ms > 600 ? "#ffbd70" : "#71ead1";
+        ctx.lineWidth = 1.8*px;
+        ctx.setLineDash(t.observed ? [] : [5*px,3*px]);
+        ctx.strokeRect(cx-bw/2,cy-bh/2,bw,bh);
+        ctx.font = "600 "+(10*px)+"px system-ui";
+        const text = "#"+t.id+" "+(names[t.label]||t.label)+" · "+ms(t.age_ms);
+        const width = ctx.measureText(text).width+8*px;
+        const x = Math.max(0,Math.min(w-width,cx-width/2));
+        const y = Math.max(0,cy-bh/2-16*px);
+        ctx.fillStyle = "#07151beb";
+        ctx.fillRect(x,y,width,15*px);
+        ctx.fillStyle = ctx.strokeStyle;
+        ctx.fillText(text,x+4*px,y+11*px);
+      }
     }
     if (layer !== "result") return;
     const px = w/525;
@@ -104,12 +126,17 @@
     draw($("model"),right,row,mode);
     $("waiting").hidden = !!right;
     set("now","F"+index+"  ·  "+ms(pts));
-    set("focus",hot.length+" van "+age.length+" tegels met een afwijking"+(row.reason==="onset"?" · nieuwe plek":""));
+    set("focus",hot.length+" van "+age.length+" tegels met een afwijking"+(row.surprise?.length?" · afwijking van spoor":row.reason==="onset"?" · nieuwe plek":""));
     set("then","F"+index+"  ·  MODEL");
     if (mode === "result") {
       set("then",last ? "F"+last.source+"  ·  "+ms(last.pts) : "NANODET");
       set("meaning",!last ? "De herkenner verwerkt het beeldmodel." : last.error ? "Fout bij herkenning" :
         last.boxes.length+" objecten · "+last.current.filter(v=>!v).length+" kaders inmiddels verouderd");
+    } else if (mode === "tracks") {
+      const m = row.motion;
+      const shift = !m ? "Start" : m.status==="uncertain" ? "Geen betrouwbare correctie" :
+        "Beeldverschuiving "+number(m.dx,1)+" × "+number(m.dy,1)+" px";
+      set("meaning",row.tracks.length+" sporen · "+shift+" · blauw is nieuw beeld");
     } else if (mode === "age") {
       set("meaning","Paars = ouder · oudste tegel "+ms(age.reduce((a,b)=>Math.max(a,b),0)));
     } else {
@@ -232,7 +259,12 @@
     const offline = !!window.gridRecording;
     const info = offline ? {name:"vtest.avi",live:false} : await (await fetch("/api/watch-info")).json();
     live = info.live;
-    if (offline) $("sim").hidden = true;
+    if (offline) $("sim").hidden = $("rig").hidden = true;
+    if (info.motion) {
+      $("track-view").hidden = false;
+      mode = "tracks";
+      document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===mode));
+    }
     if (!live) {
       const data = window.gridRecording || await (await fetch("/take.json")).json();
       const scene = $("scene");

@@ -8,6 +8,8 @@ from typing import Callable
 import cv2
 import numpy as np
 
+from .motion import Motion, predict
+
 
 @dataclass(frozen=True)
 class Snapshot:
@@ -29,6 +31,8 @@ class Signal:
     changed: np.ndarray
     strong: np.ndarray
     onset: bool
+    revealed: np.ndarray | None = None
+    unexpected: tuple[int, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -37,14 +41,16 @@ class Update:
     imported: np.ndarray
     reason: str | None
     snapshot: Snapshot | None
+    motion: Motion | None = None
 
 
 class VideoGrid:
     """One writer. Refresh and recognition run on separate clocks in media time."""
 
-    def __init__(self, tile=24, threshold=38, refresh_ms=1200, interval_ms=300, native=False):
+    def __init__(self, tile=24, threshold=38, refresh_ms=1200, interval_ms=300, native=False, motion=False):
         if not 4 <= tile <= 256 or not 1 <= threshold <= 255 or refresh_ms <= 0 or interval_ms < 0:
             raise ValueError("invalid video grid settings")
+        self.motion = motion
         self.native = native
         if native:
             from .native import kernel
@@ -75,9 +81,9 @@ class VideoGrid:
         table = cv2.integral(binary)[np.ix_(self.y, self.x)]
         return np.diff(np.diff(table, axis=0), axis=1) // 255
 
-    def _compare_python(self, frame):
+    def _compare_python(self, frame, expected):
         # Compare all three channels before any preview or detector resize.
-        b, g, r = cv2.split(cv2.absdiff(frame, self.image))
+        b, g, r = cv2.split(cv2.absdiff(frame, expected))
         peak = cv2.max(cv2.max(b, g), r)
         changed = self._counts(cv2.threshold(peak, self.threshold - 1, 255, cv2.THRESH_BINARY)[1])
         strong = self._counts(cv2.threshold(peak, 127, 255, cv2.THRESH_BINARY)[1])
@@ -87,14 +93,26 @@ class VideoGrid:
         return active, urgent, self._counts(cv2.threshold(peak, 0, 255, cv2.THRESH_BINARY)[1]) > 0
 
     def _compare(self, frame):
+        expected, valid, motion = self.image, None, None
+        if self.motion:
+            expected, valid, motion = predict(self.image, frame)
         if self.native:
             from .native import scan
-            active, urgent, modified = scan(frame, self.image, self.tile, self.threshold)
+            active, urgent, modified = scan(frame, expected, self.tile, self.threshold)
         else:
-            active, urgent, modified = self._compare_python(frame)
-        near = cv2.dilate(self.previous.astype(np.uint8), None).astype(bool)
+            active, urgent, modified = self._compare_python(frame, expected)
+        previous = self.previous
+        revealed = None
+        if valid is not None:
+            revealed = self._counts((~valid).astype(np.uint8) * 255) > 0
+            h, w = valid.shape
+            old = previous.repeat(self.tile, 0).repeat(self.tile, 1)
+            aligned = cv2.warpPerspective(old[:h, :w].astype(np.uint8), motion.matrix,
+                                          (w, h), flags=cv2.INTER_NEAREST)
+            previous = self._counts(aligned * 255) > 0
+        near = cv2.dilate(previous.astype(np.uint8), None).astype(bool)
         onset = bool(np.any(urgent & ~near))
-        return Signal(active, urgent, onset), modified
+        return Signal(active, urgent, onset, revealed), modified, motion
 
     def _write(self, frame, selected, modified):
         revised = selected if modified is None else selected & modified
@@ -112,7 +130,8 @@ class VideoGrid:
                         self.image.tobytes(), self.revisions.tobytes())
 
     def step(self, frame: np.ndarray, pts_ms: float,
-             on_signal: Callable[[Signal], None] | None = None) -> Update:
+             on_signal: Callable[[Signal], None] | None = None, *,
+             forecast: Callable | None = None) -> Update:
         if frame.ndim != 3 or frame.shape[2] != 3 or frame.dtype != np.uint8 or not frame.size:
             raise ValueError("expected an 8-bit BGR image")
         if not np.isfinite(pts_ms) or pts_ms < 0 or pts_ms <= self.pts_ms:
@@ -123,35 +142,56 @@ class VideoGrid:
             raise ValueError("video resolution changed")
         self.index += 1
         self.pts_ms = pts_ms
+        motion = None
         if self.index == 0:
             signal = Signal(self.previous.copy(), self.previous.copy(), False)
             modified = None
         else:
-            signal, modified = self._compare(frame)
+            signal, modified, motion = self._compare(frame)
+        if forecast is not None:
+            regions = forecast(self.index, pts_ms, motion, signal, self.tile)
+            if regions:
+                signal = Signal(signal.changed, signal.strong, signal.onset, signal.revealed, regions)
         if on_signal is not None:
             on_signal(signal)
         self.previous = signal.changed.copy()
         # One tile of context reduces seams at edges of moving objects.
         selection = cv2.dilate(signal.changed.astype(np.uint8), None).astype(bool)
         selection |= (pts_ms - self.imported_ms >= self.refresh_ms)
-        if self.index == 0 or selection.mean() >= 0.6:
+        # Repeatedly resampling memory smears edges and lies about tile age.
+        # Rebase from the camera after a warp or exposure correction. Revisions
+        # are conservative because old coordinates or content no longer apply.
+        if motion and (motion.moved or motion.offset):
+            modified = None
+        if modified is None or selection.mean() >= 0.6:
             selection.fill(True)
         self._write(frame, selection, modified)
-        self.dirty |= bool(signal.changed.any())
+        self.dirty |= bool(signal.changed.any() or (signal.revealed is not None and signal.revealed.any()))
         elapsed = pts_ms - self.last_request
         reason = None
         if self.index == 0:
             reason = "bootstrap"
         elif signal.onset:
             reason = "onset"
+        elif signal.unexpected:
+            reason = "surprise"
         elif self.dirty and elapsed >= self.interval_ms:
             reason = "change"
         elif elapsed >= 1000:
             reason = "periodic"
-        if reason:
+        # An extra surprise snapshot must not postpone the next scheduled check.
+        if reason and reason != "surprise":
             self.last_request = pts_ms
             self.dirty = False
-        return Update(signal, selection, reason, self.freeze() if reason else None)
+        return Update(signal, selection, reason, self.freeze() if reason else None, motion)
+
+    def recheck(self, update: Update):
+        """Schedule one ordinary review without changing the early signal."""
+        if update.reason is not None:
+            return update
+        self.last_request = self.pts_ms
+        self.dirty = False
+        return Update(update.signal, update.imported, "recheck", self.freeze(), update.motion)
 
     def current(self, snapshot: Snapshot, box: tuple[int, int, int, int]) -> bool:
         """Check the content revision of each tile touched by a half-open box."""

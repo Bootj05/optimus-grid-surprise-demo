@@ -8,3 +8,6 @@ docs/vision/scan.json linguist-generated=true
 docs/vision/stress.json linguist-generated=true
 docs/vision/preview.gif binary linguist-generated=true
 web/take.json.gz binary linguist-generated=true
+docs/motion/*.json linguist-generated=true
+docs/motion/*.gif binary linguist-generated=true
+web/rig.json.gz binary linguist-generated=true

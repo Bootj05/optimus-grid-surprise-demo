@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 — Voorspellen bij bewegende camera
+
+- Schatting van camerabeweging en belichting uit de pixels. Nieuw zichtbare randen krijgen een eigen masker.
+- Tijdelijke objectsporen met bronklok, verplaatsing, schijnbare groei, oplopende onzekerheid en een begrensde geschiedenis voor late resultaten.
+- `--motion` toont sporen op eigen video. `--feedback` voegt gewone hercontroles en beschermde aanvragen bij onverwachte afwijkingen toe.
+- [Bewegingslab](docs/motion/README.md) met twee onafhankelijke virtuele camera’s, vier scenario’s, vijf seeds, een controle zonder terugkoppeling, een offline export en een proef met NanoDet op twee opnamen en een verschuivende uitsnede.
+- Tests voor onder meer vertraagde resultaten, scènewissels, kleurverandering bij gelijke helderheid, afdekking, terugkaatsing, pariteit met de native scan en bediening in Chromium.
+
 ## 0.3.0 — Aandacht vóór herkenning
 
 - Volledige BGR-invoer uit lokale video, bronklok, regionale revisies en onveranderlijke beeldversies voor NanoDet.

@@ -1,8 +1,26 @@
 # Optimus Grid — Predictive Vision Lab
 
+**Can a robot notice that its prediction is wrong before it recognises the object again?** A ball rolls behind a crate. The camera keeps turning. In one run the ball continues. In the other it hits a hidden stop and rolls back. At frame 59 the grid flags activity on the wrong side of the crate. At frame 66 the detector sees enough of the ball to recognise it again.
+
+![The low camera predicts the ball's path. An independent overhead view reveals the bounce.](docs/motion/preview.gif)
+
+**Run the replay with Python 3.10+ and a browser.** Start `python3 demo.py serve`, open [the motion lab](http://127.0.0.1:8765/motion) and choose **Terugkaatsing**. Step through **Afwijking** and **Terug in beeld**. Try **Rechtdoor** as the control. No weights or external packages are needed for playback.
+
+Across five variations of this simulated scene, all five reversals triggered the warning. One of the five straight passes triggered it too. The seven-frame gap is 350 ms of simulated time at 20 fps. It measures the interval between a spatial cue and a new detection. The controlled experiment uses a colour and shape detector. Real videos use NanoDet. [Method, counterexamples and data](docs/motion/README.md).
+
+## Nieuw in 0.4
+
+De [bewegingsproef](docs/motion/README.md) laat de camera draaien, het licht verspringen en de bal achter een kist verdwijnen. Alleen de beoordelaar kent de werkelijke positie. Klik op **Zichtbaar** om de controlecamera en de uitkomsten te verbergen. Vergelijk bij **Lege hal** de standen **Ruw** en **Gecorrigeerd**.
+
+Maak met `python3 -m optimus_grid.vision.export --motion` een zelfstandig afspeelbare `results/Optimus-Grid-0.4.html`. De browser toont vier opgenomen proeven. Voor een nieuwe berekening met twee gescheiden camerastandpunten gebruik je na installatie van de videopakketten `python demo.py motion-lab`.
+
+Bij eigen videobestanden kiest `--motion` voor correctie en tijdelijke objectsporen. Met `--feedback` mag de voorspelling ook een nieuwe analyse aanvragen. Met de extra controles viel de eerste treffer op de twee oorspronkelijke clips vier keer eerder, vijf keer op hetzelfde bronframe en één keer later. Ze vroegen 83 analyses in plaats van 57 en gebruikten meer CPU-tijd. De standaardroute blijft beschikbaar zonder beide opties.
+
+## De eerdere videoproef
+
 **Can a robot notice a 100 ms event while its detector is busy for 500 ms?** Optimus Grid compares every pixel against visual memory and dispatches immutable snapshots to a separate NanoDet worker. In a controlled replay, two pedestrians appeared in frames 3 and 4. The detector reported them at frame 22. The display kept the original timestamp and flagged both boxes as historical.
 
-![Camera and attention on the left, last recognised model snapshot on the right](docs/vision/preview.gif)
+[Bekijk de animatie van de vertraagde herkenner](docs/vision/preview.gif).
 
 **Try it in under a minute.** Run `python3 demo.py serve` and open [the video lab](http://127.0.0.1:8765/watch). Choose **100 ms in beeld** → **+500 ms** → **Naar de uitkomst**. Switch to **Normaal** and jump to the result again. The included replays need only Python 3.10+ and a browser. [Methods, full measurements and limitations](docs/vision/README.md).
 
@@ -28,7 +46,7 @@ python demo.py vision-setup --sample
 python demo.py watch --open
 ```
 
-Vervang de laatste opdracht door `python demo.py watch mijn-video.mp4 --open` voor een eigen opname. Met `--native` gebruikt de scanner een lokale Linux C++17-compiler. [Stresstest, benchmarks en volledige handleiding](docs/vision/README.md).
+Vervang de laatste opdracht door `python demo.py watch mijn-video.mp4 --feedback --open` om op je eigen opname ook de tab **Sporen** te gebruiken. Met `--native` gebruikt de scanner een lokale Linux C++17-compiler. [Stresstest, benchmarks en volledige handleiding](docs/vision/README.md).
 
 ## Rastersimulator
 
@@ -139,6 +157,7 @@ Bekijk de [toelichting op deze benchmark](docs/benchmark-results.md), de [volled
 
 | Onderwerp | Document |
 | --- | --- |
+| Bewegingscorrectie, objectsporen en 3D-proeven | [Bewegingslab](docs/motion/README.md) |
 | Videolab en NanoDet op CPU | [Videoproef en prestatiemetingen](docs/vision/README.md) |
 | Datastroom, modellen en strategieën | [Architectuur](docs/architecture.md) |
 | Interpretatie, vergelijking en beperkingen van cijfers | [Metrics en experimenten](docs/metrics.md) |

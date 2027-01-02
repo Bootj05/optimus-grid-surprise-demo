@@ -20,6 +20,10 @@ WEB_ROOT = Path(__file__).resolve().parent.parent / "web"
 STATIC = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/index.html": ("index.html", "text/html; charset=utf-8"),
+    "/motion": ("motion.html", "text/html; charset=utf-8"),
+    "/motion.js": ("motion.js", "text/javascript; charset=utf-8"),
+    "/motion.css": ("motion.css", "text/css; charset=utf-8"),
+    "/rig.json": ("rig.json.gz", "application/json"),
     "/watch": ("watch.html", "text/html; charset=utf-8"),
     "/watch.js": ("watch.js", "text/javascript; charset=utf-8"),
     "/watch.css": ("watch.css", "text/css; charset=utf-8"),
@@ -64,7 +68,7 @@ def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int
             self.send_response(status)
             self.send_header("Content-Type", content_type)
             self.send_header("Content-Length", str(len(data)))
-            if urlsplit(self.path).path == "/take.json" and status == 200:
+            if urlsplit(self.path).path in ("/take.json", "/rig.json") and status == 200:
                 self.send_header("Content-Encoding", "gzip")
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
@@ -127,7 +131,7 @@ def make_server(config: Config | None = None, host: str = "127.0.0.1", port: int
                     self._respond(200, (WEB_ROOT / filename).read_bytes(), mime, head_only)
                 elif url.path == "/api/watch-info":
                     self._json(200, {"live": feed is not None, "native": bool(feed and feed.native),
-                                     "name": feed.path.name if feed else "vtest.avi"}, head_only)
+                                     "motion": bool(getattr(feed, "motion", False)), "name": feed.path.name if feed else "vtest.avi"}, head_only)
                 elif url.path == "/api/watch":
                     self._stream(url.query, head_only)
                 elif url.path == "/api/catalog":

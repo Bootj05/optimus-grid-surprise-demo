@@ -38,6 +38,39 @@ def check(page, address):
     page.set_viewport_size({"width": 1440, "height": 1000})
 
 
+def check_motion(page, address):
+    page.goto(address)
+    expect(page.locator("#camera")).to_have_attribute("data-frame", "50")
+    expect(page.locator("#visibility")).to_have_text("Afgedekt")
+    expect(page.locator("#stamp")).to_contain_text("SCHATTING")
+    page.locator('[data-scene="bounce"]').click()
+    expect(page.locator("#stamp")).to_contain_text("AFWIJKING")
+    page.locator("#truth").click()
+    expect(page.locator("#blind")).to_be_visible()
+    expect(page.locator("#metric")).to_have_text("Actieve tegels")
+    page.locator("#truth").click()
+    page.get_by_role("button", name="Terug in beeld").click()
+    expect(page.locator("#stamp")).to_contain_text("METING")
+    expect(page.locator("#note")).to_contain_text("te ver")
+    page.get_by_role("button", name="Afwijking").click()
+    expect(page.locator("#tiles")).to_contain_text("onverwacht")
+    page.locator("#prev").click()
+    expect(page.locator("#stamp")).to_contain_text("SCHATTING")
+    page.locator('[data-scene="empty"]').click()
+    page.locator('[data-grid="raw"]').click()
+    expect(page.locator("#metric")).to_have_text("Actieve tegels")
+    page.locator('[data-scene="approach"]').click()
+    expect(page.locator("#metric")).to_have_text("Schijnbare groei")
+    page.set_viewport_size({"width": 390, "height": 844})
+    assert page.evaluate("document.body.scrollWidth") <= 390
+    page.locator("#speed").select_option("2")
+    page.locator("#play").click()
+    expect(page.locator("#play")).to_have_text("Opnieuw", timeout=10000)
+    expect(page.locator("#camera")).to_have_attribute("data-frame", "100")
+    expect(page.locator("#error")).to_be_hidden()
+    page.set_viewport_size({"width": 1440, "height": 1000})
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--browser", help="Path to a local Chrome/Chromium executable")
@@ -56,9 +89,13 @@ def main():
             page.goto(base)
             expect(page.locator("#play-button")).to_be_enabled(timeout=20000)
             check(page, base + "/watch")
+            check_motion(page, base + "/motion")
             target = Path(tmp) / "preview.html"
             export(target)
             page.context.set_offline(True)
+            motion = Path(tmp, "motion.html")
+            export(motion, motion=True)
+            check_motion(page, motion.as_uri())
             check(page, target.as_uri())
             if args.screenshot:
                 page.reload()
@@ -70,7 +107,7 @@ def main():
     finally:
         server.shutdown()
         server.server_close()
-    print("PASS simulator, video, offline HTML, delayed event, playback and mobile controls")
+    print("PASS simulator, motion, video, offline HTML, delayed event, playback and mobile controls")
 
 
 if __name__ == "__main__":

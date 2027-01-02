@@ -1,6 +1,6 @@
 # Vervolgstappen
 
-De [videoproeven van 0.3](vision/README.md) tonen afzonderlijke aandacht en neurale herkenning, inclusief een vertraagde worker, een gecontroleerde korte gebeurtenis en een CPU-vergelijking. De volgende vragen zijn nog open.
+Het [bewegingslab van 0.4](motion/README.md) test nu eigen camerabeweging, kort objectgeheugen en afwijkingen van een voorspelling. De [videoproeven van 0.3](vision/README.md) tonen afzonderlijke aandacht en neurale herkenning, inclusief een vertraagde worker, een gecontroleerde korte gebeurtenis en een CPU-vergelijking. De volgende vragen zijn nog open.
 
 ## Wanneer is selectief verversen beter?
 
@@ -8,7 +8,7 @@ Vergelijk op langere, vooraf apart gehouden opnamen een vaste timer, volledige v
 
 ## Beweging en onzekerheid
 
-De videoroute vergelijkt met een behouden kleurbeeld. Een bewegende camera kan bijna alle tegels veranderen. Schat de eigen beweging, publiceer een geldigheidskaart voor nieuw zichtbare randen en laat onzekere regio's opnieuw beoordelen. Maak later onderscheid tussen een waargenomen positie en een geschatte positie van een object. Houd rekening met gewijzigde context buiten de begrenzing van het object.
+Test de huidige correctie bij verplaatsing met sterke parallax, weinig textuur, reflecties en bewegende voorgronden. Bepaal op vooraf gescheiden opnamen hoe vaak het signaal ten onrechte afgaat. Bij één van de vijf gewone doorgangen in 0.4 was er een onterechte melding. Meet ook hoe vaak twee kruisende objecten van spoor wisselen. Kalibreer de onzekerheidsstraal voordat je er een waarschijnlijkheid aan verbindt. Onderzoek of extra controles binnen een vast CPU-budget nog iets opleveren.
 
 ## Python of C++?
 

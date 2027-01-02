@@ -10,6 +10,12 @@ from .assets import SAMPLE, WEIGHTS, prepare
 def register(commands):
     setup = commands.add_parser("vision-setup", help="Download en controleer de NanoDet-gewichten.")
     setup.add_argument("--sample", action="store_true", help="Haal ook de opnamen met voetgangers en fietsers op.")
+    rig = commands.add_parser("motion-lab", help="Draai de 3D-proeven met twee gescheiden camera’s.")
+    rig.add_argument("--seeds", type=int, nargs="+", default=[7])
+    rig.add_argument("--native", action="store_true")
+    rig.add_argument("--no-feedback", action="store_true", help="Schakel extra controles vanuit sporen uit.")
+    rig.add_argument("--record", type=Path, help="Bewaar de eerste seed als herhaling (.json.gz).")
+    rig.add_argument("--json", type=Path, default=Path("results/motion.json"))
     for name, description in (
         ("watch", "Bekijk aandacht en herkenning tijdens het afspelen van een video."),
         ("stress", "Meet de onafhankelijke aandachtslaag bij trage herkenning."),
@@ -19,6 +25,10 @@ def register(commands):
         parser.add_argument("video", type=Path, default=SAMPLE, nargs="?")
         parser.add_argument("--frames", type=int, default=795 if name == "watch" else 96)
         parser.add_argument("--native", action="store_true", help="Bouw en gebruik de Linux C++17-scan.")
+        parser.add_argument("--motion", action="store_true",
+                            help="Schat camerabeweging en lichtwissels. Volg objecten bij watch en stress.")
+        if name != "vision-bench":
+            parser.add_argument("--feedback", action="store_true", help="Activeer --motion en spoorgebonden hercontroles.")
         if name == "watch":
             parser.add_argument("--port", type=int, default=8765)
             parser.add_argument("--open", action="store_true")
@@ -44,6 +54,13 @@ def execute(args):
                            f" ({exc})") from exc
     from ..cli import write_json
     from ..core import Config
+    if args.command == "motion-lab":
+        from ..rig.trial import suite
+        if args.record and (args.record.resolve() == args.json.resolve()
+                            or not args.record.name.endswith(".json.gz")):
+            raise ValueError("Kies een apart .json.gz-bestand voor de herhaling.")
+        write_json(args.json, suite(args.seeds, args.native, args.record, not args.no_feedback))
+        return
     if not WEIGHTS.is_file() or not args.video.is_file():
         raise ValueError("Controleer het videopad en draai python3 demo.py vision-setup --sample.")
     if not 1 <= args.frames <= 100_000:
@@ -53,21 +70,22 @@ def execute(args):
         from ..server import serve
         from .feed import Feed
         serve(Config(), port=args.port, open_browser=args.open,
-              feed=Feed(args.video, args.frames, NanoDet(), args.native))
+              feed=Feed(args.video, args.frames, NanoDet(), args.native, args.motion, args.feedback))
         return
     if args.json.resolve() in {args.video.resolve(), WEIGHTS.resolve()} or (
             getattr(args, "labels", None) and args.json.resolve() == args.labels.resolve()):
         raise ValueError("Kies een apart uitvoerpad.")
     if args.command == "stress":
         from .assets import DIGEST, checksum
-        result = next(stream(args.video, args.frames, NanoDet(), args.delay_ms, native=args.native))
+        result = next(stream(args.video, args.frames, NanoDet(), args.delay_ms, native=args.native, motion=args.motion,
+                             feedback=args.feedback))
         result.update(sha256=checksum(args.video), video=args.video.name, model_sha256=DIGEST)
         print(f"{result['frames']} frames, {result['stats']['completed']} analyses, "
               f"P99 aandacht {result['attention_p99_ms']} ms, "
               f"P99 herkenning {result['recognition_p99_ms']} ms")
     else:
         from .benchmark import compare
-        result = compare(args.video, args.frames, args.labels, args.deadline_ms, args.native)
+        result = compare(args.video, args.frames, args.labels, args.deadline_ms, args.native, args.motion)
         for row in result["runs"]:
             hits = row["on_time"] if row["on_time"] is not None else "—"
             print(f"{row['policy']:10s} {row['stride']}/{row['phase']}   {row['calls']:5d} analyses   "

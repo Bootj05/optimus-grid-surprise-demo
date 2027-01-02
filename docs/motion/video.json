@@ -1,0 +1,171 @@
+{
+  "model": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+  "opencv": "4.12.0",
+  "clips": [
+    {
+      "video": "vtest.avi",
+      "digest": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+      "pan": false,
+      "frames": 96,
+      "tile_comparisons": 72960,
+      "policies": {
+        "original": {
+          "active": 4300,
+          "onsets": 5,
+          "calls": 31,
+          "rechecks": 0,
+          "warped": 0,
+          "cpu_s": 1.68,
+          "surprises": 0,
+          "first_source": {
+            "left": 0,
+            "centre": 0,
+            "right": 0,
+            "bag": 13,
+            "companion": 19,
+            "jeans": 43,
+            "distant": 83
+          }
+        },
+        "motion": {
+          "active": 4300,
+          "onsets": 5,
+          "calls": 31,
+          "rechecks": 0,
+          "warped": 0,
+          "cpu_s": 3.852,
+          "surprises": 0,
+          "first_source": {
+            "left": 0,
+            "centre": 0,
+            "right": 0,
+            "bag": 13,
+            "companion": 19,
+            "jeans": 43,
+            "distant": 83
+          }
+        },
+        "feedback": {
+          "active": 4300,
+          "onsets": 5,
+          "calls": 50,
+          "rechecks": 44,
+          "warped": 0,
+          "cpu_s": 5.074,
+          "surprises": 0,
+          "first_source": {
+            "left": 0,
+            "centre": 0,
+            "right": 0,
+            "bag": 12,
+            "companion": 18,
+            "jeans": 41,
+            "distant": 83
+          }
+        }
+      }
+    },
+    {
+      "video": "bikes.mp4",
+      "digest": "91028f9d6c72cc8137d8bd05678bdfcf5ab7c8fd9d7b77de70ce7a3ade257bb5",
+      "pan": false,
+      "frames": 160,
+      "tile_comparisons": 51516,
+      "policies": {
+        "original": {
+          "active": 14529,
+          "onsets": 11,
+          "calls": 26,
+          "rechecks": 0,
+          "warped": 0,
+          "cpu_s": 1.615,
+          "surprises": 0,
+          "first_source": {
+            "cyclist": 105,
+            "bicycle": 113,
+            "parked-bike": 145
+          }
+        },
+        "motion": {
+          "active": 9204,
+          "onsets": 13,
+          "calls": 26,
+          "rechecks": 0,
+          "warped": 127,
+          "cpu_s": 3.938,
+          "surprises": 0,
+          "first_source": {
+            "cyclist": 105,
+            "bicycle": 113,
+            "parked-bike": 145
+          }
+        },
+        "feedback": {
+          "active": 9204,
+          "onsets": 13,
+          "calls": 33,
+          "rechecks": 11,
+          "warped": 127,
+          "cpu_s": 4.748,
+          "surprises": 0,
+          "first_source": {
+            "cyclist": 109,
+            "bicycle": 109,
+            "parked-bike": 145
+          }
+        }
+      }
+    },
+    {
+      "video": "bikes.mp4",
+      "digest": "91028f9d6c72cc8137d8bd05678bdfcf5ab7c8fd9d7b77de70ce7a3ade257bb5",
+      "pan": true,
+      "frames": 160,
+      "tile_comparisons": 45792,
+      "policies": {
+        "original": {
+          "active": 21678,
+          "onsets": 9,
+          "calls": 25,
+          "rechecks": 0,
+          "warped": 0,
+          "cpu_s": 1.456,
+          "surprises": 0,
+          "first_source": {
+            "cyclist": 113,
+            "bicycle": 113,
+            "parked-bike": 145
+          }
+        },
+        "motion": {
+          "active": 9640,
+          "onsets": 18,
+          "calls": 31,
+          "rechecks": 0,
+          "warped": 108,
+          "cpu_s": 3.979,
+          "surprises": 0,
+          "first_source": {
+            "cyclist": 113,
+            "bicycle": 113,
+            "parked-bike": 145
+          }
+        },
+        "feedback": {
+          "active": 9640,
+          "onsets": 18,
+          "calls": 36,
+          "rechecks": 8,
+          "warped": 108,
+          "cpu_s": 4.634,
+          "surprises": 0,
+          "first_source": {
+            "cyclist": 113,
+            "bicycle": 113,
+            "parked-bike": 145
+          }
+        }
+      }
+    }
+  ]
+}

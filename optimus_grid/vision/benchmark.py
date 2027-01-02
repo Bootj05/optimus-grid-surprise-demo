@@ -70,9 +70,9 @@ def score(events, observations, stamps, size, deadline_ms):
     return scores
 
 
-def _run(path, limit, detector, mode, native, stride=1, phase=0):
+def _run(path, limit, detector, mode, native, stride=1, phase=0, motion=False):
     # Compile and load before the timed loop. All policies pay decode and snapshot costs.
-    grid = VideoGrid(native=native) if mode in ("sentinel", "fresh") else None
+    grid = VideoGrid(native=native, motion=motion) if mode in ("sentinel", "fresh") else None
     stamps, observations, costs = [], [], []
     last = None
     finish = imported = estimated = 0
@@ -133,7 +133,7 @@ def _run(path, limit, detector, mode, native, stride=1, phase=0):
                analyses=[i for i, _, _ in observations])
     return row, observations, stamps, size
 
-def compare(path: Path, limit: int, labels: Path | None, deadline: int, native: bool):
+def compare(path: Path, limit: int, labels: Path | None, deadline: int, native: bool, motion: bool = False):
     if deadline < 1:
         raise ValueError("deadline must be positive")
     digest = checksum(path)
@@ -145,7 +145,7 @@ def compare(path: Path, limit: int, labels: Path | None, deadline: int, native: 
     plans += [("timer", stride, phase) for stride in (2, 3, 4, 8) for phase in range(stride)]
     runs = []
     for mode, stride, phase in plans:
-        row, observations, stamps, size = _run(path, limit, detector, mode, native, stride, phase)
+        row, observations, stamps, size = _run(path, limit, detector, mode, native, stride, phase, motion)
         if runs and row["frames"] != runs[0]["frames"]:
             raise RuntimeError("Niet alle strategieën ontvingen hetzelfde aantal frames.")
         scores = score(events, observations, stamps, size, deadline)
@@ -165,7 +165,7 @@ def compare(path: Path, limit: int, labels: Path | None, deadline: int, native: 
     eligible = [r for r in candidates if r["mean_cpu_ms"] <= runs[1]["cpu_ms"]]
     return dict(kind="vision-benchmark", video=path.name, sha256=digest, model_sha256=DIGEST,
                 opencv=cv2.__version__, onnxruntime=ort.__version__, numpy=np.__version__,
-                python=platform.python_version(), machine=platform.machine(), native=native,
+                python=platform.python_version(), machine=platform.machine(), native=native, motion=motion,
                 threshold=detector.threshold, size=size, deadline_ms=deadline, labels=events,
                 runs=runs, timers=candidates,
                 best_timer_within_sentinel_cpu=max(eligible, key=lambda x: (x["mean_on_time"], -x["mean_cpu_ms"]))

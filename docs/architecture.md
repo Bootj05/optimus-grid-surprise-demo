@@ -1,6 +1,6 @@
 # Architectuur van de rastersimulator
 
-Dit document beschrijft de zes gesimuleerde strategieën. [Het videolab](vision/README.md) heeft een aparte uitvoering met BGR-beelden, een begrensde wachtrij, NanoDet en een optionele C++-scan.
+Dit document beschrijft de zes gesimuleerde strategieën. Het [bewegingslab](motion/README.md) gebruikt een aparte 3D-testwereld en schat de beweging uitsluitend uit model- en camerapixels. [Het videolab](vision/README.md) heeft een aparte uitvoering met BGR-beelden, een begrensde wachtrij, NanoDet en een optionele C++-scan.
 
 ## Doel van het experiment
 

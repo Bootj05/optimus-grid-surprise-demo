@@ -38,6 +38,7 @@ jobs:
         run: |
           node --check web/app.js
           node --check web/watch.js
+          node --check web/motion.js
           node tests/web_smoke.cjs
       - name: Test Chromium playback and the offline export
         if: matrix.python == '3.12'

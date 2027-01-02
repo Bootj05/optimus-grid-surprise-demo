@@ -1,6 +1,6 @@
 # Metrics en experimenten
 
-Deze definities gelden voor de rastersimulator. [De metingen van het videolab](vision/README.md) hebben eigen definities voor deadlines, tegelrevisies, wachtrijen en CPU-tijd.
+Deze definities gelden voor de rastersimulator. In het [bewegingslab](motion/README.md) staan de definities van afdekking, voorspellingsfout, spoorbehoud en vroege signalen. [De metingen van het videolab](vision/README.md) hebben eigen definities voor deadlines, tegelrevisies, wachtrijen en CPU-tijd.
 
 ## Een eerlijke vergelijking
 

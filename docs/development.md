@@ -1,5 +1,11 @@
 # Ontwikkelen
 
+## Bewegingslab
+
+De [meetopzet](motion/README.md) beschrijft de afgescheiden 3D-generator, beoordelaar en videovergelijking. De generator deelt alleen beeldpixels en presentatietijd met `Observer.step`. Een waarnemer houdt zijn eigen toestand bij. Houd de twee camerastandpunten en de testlabels gescheiden.
+
+Met `python -m unittest tests.test_motion -v` controleer je de opgenomen proef en, met de videopakketten, ook de actuele berekening. De matrix in CI heeft één volledige configuratie met OpenCV, ONNX Runtime, FFmpeg en Chromium. De standaardbibliotheek kan de opgeslagen herhaling zonder die afhankelijkheden afspelen.
+
 ## Videolab
 
 Zie de [reproduceerbare videoproeven](vision/README.md). De module `optimus_grid/vision` bevat de lezer, kleurvergelijking, modelbeheer, C++-kern, inferentieworker, CPU-detector, stresstest en timervergelijking. De gewone simulator en de HTML-export importeren die extra pakketten pas voor een nieuwe analyse.
@@ -56,6 +62,9 @@ python3 demo.py replay --scenario mixed --seed 7 --json results/replay.json
 | [`optimus_grid/cli.py`](../optimus_grid/cli.py) | Argumenten, consoleuitvoer en atomische exports |
 | [`optimus_grid/server.py`](../optimus_grid/server.py) | Lokale HTTP-server en invoergrenzen |
 | [`optimus_grid/video_tests.py`](../optimus_grid/video_tests.py) | Optionele MP4-encode/decodeproef op dezelfde modelketen |
+| [Bewegingscorrectie](../optimus_grid/vision/motion.py) | Model naar huidige cameracoördinaten, belichting en geldigheid |
+| [Sporen](../optimus_grid/vision/tracks.py) | Associatie op brontijd, voorspellen en extra controles |
+| [3D-opstelling](../optimus_grid/rig/) | Gescheiden camerabeelden, vormdetector, evaluatie en NanoDet-vergelijking |
 | [`web/`](../web/) | Offline interface en Canvas-weergave |
 | [`tests/`](../tests/) | Regressie- en integratietests |
 
@@ -67,6 +76,8 @@ De standaardserver luistert op `127.0.0.1:8765`. Een andere poort kies je met `p
 
 | GET-endpoint | Uitvoer |
 | --- | --- |
+| `/motion` | Vier opgenomen bewegingsproeven met tijdlijn en onafhankelijke controlecamera |
+| `/rig.json` | Gecomprimeerde opnamen, camerabeelden en uitkomsten voor `/motion` |
 | `/watch` | Opgenomen videoproeven bij `serve` of nieuwe verwerking bij `watch` |
 | `/api/watch-info` | Actieve modus, videonaam en gebruik van de C++-kern |
 | `/api/watch?delay=500` | Eén actieve NDJSON-stream bij `watch`, met 0 of 500 ms extra wachttijd |
